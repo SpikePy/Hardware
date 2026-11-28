@@ -1,9 +1,13 @@
-- Desktop
+- Desktop ([tuning & settings](desktop-tuning.md))
     - CPU: AMD Ryzen 7 9800X3D (8 Core/16 Threads)
+        - Curve Optimizer −50 all-core, PBO default, max boost ~5.25 GHz
     - Cooler: NOCTUA NH-D15 G2 LBC
-    - Mainboard: Gigabyte X870 Gaming WIFI6
-    - RAM: 2*16GB Patriot VIPER VENOM DDR5-6000
+    - Mainboard: Gigabyte X870 Gaming WIFI6 (BIOS F14e)
+    - RAM: 2*16GB Patriot VIPER VENOM DDR5-6000 CL30 (PVV532G600C30K)
+        - ICs: SK Hynix
+        - 6000 MT/s, FCLK 2100, 30-40-40-76, tRFC1 600 (200 ns), 1.35 V
     - Graphics Card: AMD Radeon RX 9070 XT (XFX Swift AMD Radeon RX 9070XT Triple Fan Gaming Edition)
+        - Undervolt −75 mV, power limit 304 W (stock), no clock/memory OC
     - Storage:
         - SSD 1: Samsung SSD 9100 PRO 4TB
         - SSD 2: Samsung SSD 9100 PRO 4TB

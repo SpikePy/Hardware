@@ -1,0 +1,74 @@
+# Desktop – Tuning & Settings
+
+_Last updated: 2026-11-28 · OS: CachyOS (Linux 7.3) · values read live where possible_
+
+## BIOS (Gigabyte X870 Gaming WIFI6)
+| Setting | Value | Note |
+|---|---|---|
+| BIOS version | F14e (AGESA 1.3.0.1e) | F13 caused RAM bit flips even at stock – fixed by F14e |
+| EXPO | 6000 MT/s profile | |
+| FCLK | 2100 MHz | UCLK = MCLK = 3000 MHz (1:1) |
+| PBO | default | |
+| Curve Optimizer | −50 all-core | firmware clamps anything below −50 |
+| Curve Shaper | 0 (all bands) | −30 tested stable |
+| Memory Context Restore | Auto | |
+| Integrated graphics | disabled | |
+
+## CPU – AMD Ryzen 7 9800X3D
+| Item | Value |
+|---|---|
+| Max boost | ~5.25 GHz (all cores reach 5.22–5.24 GHz single-core) |
+| Voltage | Curve Optimizer −50 (est. −150 to −250 mV vs. stock curve; Vcore not readable under Linux) |
+| All-core load (16 threads) | 83 W · 51 °C |
+| Peak (CPU + RAM + cache) | 96 W · 58 °C |
+| Idle | ~31 W · 42 °C |
+| Cooler | Noctua NH-D15 G2 LBC |
+
+Curve Optimizer / Shaper comparison (all-core load):
+
+| Setting | Power | Temp | Stability |
+|---|---|---|---|
+| CO −15 | 102 W | 61 °C | stable |
+| Curve Shaper −30, CO 0 | 92 W | 57 °C | stable incl. load changes |
+| CO −50 | 83 W | 51 °C | 1 crash + 1 shutdown hang on load change |
+| Shaper −30 + CO −20 | ~81 W | ~48 °C | stable (limit) – CO −25 crashed |
+
+Fallback if CO −50 misbehaves: Curve Shaper −30 + CO −10, or CO −40.
+
+## RAM – 2× 16 GB Patriot Viper Venom DDR5-6000 CL30 (PVV532G600C30K)
+| Item | Value |
+|---|---|
+| Memory ICs | **SK Hynix** |
+| Speed | 6000 MT/s (MCLK 3000 MHz), FCLK 2100 MHz |
+| Voltage | 1.35 V (EXPO) |
+| Primary timings | 30-40-40-76, tRC 117 |
+| tRFC1 | **600 (200 ns)** – stock 884 (295 ns); 510 (170 ns) passed tests but crashed after boot |
+| tREFI | 11677 (3.9 µs) – stock |
+| tWR | 90 |
+| Command rate / GDM | 1T / on |
+
+Memory benchmark (latency = random access over 1 GiB; bandwidth = 16 threads):
+
+| Config | Latency | Read | Copy | Triad |
+|---|---|---|---|---|
+| EXPO stock (tRFC1 884) | 77.4 ns | 61.4 GB/s | 41.7 GB/s | 46.3 GB/s |
+| tRFC1 750 | 75.2 ns | 62.3 GB/s | 42.5 GB/s | 47.2 GB/s |
+| **tRFC1 600 (current)** | **73.4 ns** | **63.5 GB/s** | **43.6 GB/s** | **48.4 GB/s** |
+| tRFC1 510 (unstable) | 71.5 ns | 64.0 GB/s | 44.0 GB/s | 48.8 GB/s |
+
+## GPU – AMD Radeon RX 9070 XT (XFX Swift Triple Fan Gaming Edition)
+| Item | Value |
+|---|---|
+| Voltage offset | −75 mV (LACT) |
+| Power limit | 304 W (default; max 374 W) |
+| Clock offset | 0 MHz |
+| VRAM | 16 GB GDDR6, memory clock 1258 MHz (≈20 Gbps effective), no memory OC |
+| Power profile | VR (LACT, manual performance level) |
+| Link | PCIe 5.0 x16 |
+| Idle | ~29 W · ~36 °C, fans stopped (zero-RPM) |
+
+## Storage
+| Drive | Link |
+|---|---|
+| Samsung 9100 PRO 4 TB (system) | PCIe 5.0 x4 |
+| Samsung 9100 PRO 4 TB (data) | PCIe 4.0 x2 (chipset slot shared lanes) |
