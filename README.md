@@ -2,7 +2,8 @@
     - CPU: AMD Ryzen 7 9800X3D (8 Core/16 Threads)
         - Curve Optimizer −50 all-core, PBO default, max boost ~5.25 GHz
     - Cooler: NOCTUA NH-D15 G2 LBC
-    - Mainboard: Gigabyte X870 Gaming WIFI6 (BIOS F14e, 2026-10-19)
+    - Mainboard: Gigabyte X870 Gaming WIFI6
+        - BIOS F14e (2026-10-19)
     - RAM: 2*16GB Patriot VIPER VENOM DDR5-6000 CL30 (PVV532G600C30K)
         - ICs: SK Hynix
         - 6000 MT/s, FCLK 2100, 30-40-40-76, tRFC1 600 (200 ns), 1.35 V
@@ -27,10 +28,8 @@
                 - 7HZ x Crinacle Zero: 2
                 - Moondrop Chu 2
             - Wireless:
-                - Samsung Galaxy Buds 4 Pro
-                - Sennheiser MOMENTUM Sport
-                - Jabra Elite 8 Active
-                - Anker Soundcore AeroClip
+                - Bose QuietComfort Earbuds II
+                - Anker Soundcore AeroClip 2
     - Power Supply: bequiet! STRAIGHT POWER 11 PLATINUM (E11-PT-850W)
     - Case: Fractal Design Epoch
 - Peripherials
