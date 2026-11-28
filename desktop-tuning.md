@@ -5,7 +5,7 @@ _Last updated: 2026-11-28 · OS: CachyOS (Linux 7.3) · values read live where p
 ## BIOS (Gigabyte X870 Gaming WIFI6)
 | Setting | Value | Note |
 |---|---|---|
-| BIOS version | F14e (AGESA 1.3.0.1e) | F13 caused RAM bit flips even at stock – fixed by F14e |
+| BIOS version | F14e (2026-10-19, AGESA 1.3.0.1e) | F13 caused RAM bit flips even at stock – fixed by F14e |
 | EXPO | 6000 MT/s profile | |
 | FCLK | 2100 MHz | UCLK = MCLK = 3000 MHz (1:1) |
 | PBO | default | |
@@ -59,6 +59,7 @@ Memory benchmark (latency = random access over 1 GiB; bandwidth = 16 threads):
 ## GPU – AMD Radeon RX 9070 XT (XFX Swift Triple Fan Gaming Edition)
 | Item | Value |
 |---|---|
+| VBIOS | 113-EXT108832-100 (ver 023.008.000.068.000001, build 00131175, 2024-12-04) |
 | Voltage offset | −75 mV (LACT) |
 | Power limit | 304 W (default; max 374 W) |
 | Clock offset | 0 MHz |
