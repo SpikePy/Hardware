@@ -48,15 +48,15 @@ Fallback if CO −45 misbehaves: CO −40, or Curve Shaper −30 + CO −10.
 | tWR | 90 |
 | Command rate / GDM | 1T / on |
 
-Memory benchmark (latency = random access over 1 GiB; bandwidth = 16 threads):
+Memory benchmark (latency = random access over 1 GiB, lower is better; bandwidth = 16 threads; `%` relative to EXPO stock = 100%):
 
 | Config | Latency | Read | Copy | Triad |
 |---|---|---|---|---|
-| EXPO stock (tRFC1 884) | 77.4 ns | 61.4 GB/s | 41.7 GB/s | 46.3 GB/s |
-| tRFC1 750 | 75.2 ns | 62.3 GB/s | 42.5 GB/s | 47.2 GB/s |
-| tRFC1 600 | 73.4 ns | 63.5 GB/s | 43.6 GB/s | 48.4 GB/s |
-| tRFC1 510 (unstable) | 71.5 ns | 64.0 GB/s | 44.0 GB/s | 48.8 GB/s |
-| **tRFC1 600 + tREFI 32767 (current)** | **69.9 ns** | **65.0 GB/s** | **45.5 GB/s** | **50.1 GB/s** |
+| EXPO stock (tRFC1 884, tREFI 11677) | 77.4 ns (100.0%) | 61.4 GB/s (100.0%) | 41.7 GB/s (100.0%) | 46.3 GB/s (100.0%) |
+| tRFC1 750 | 75.2 ns (97.2%) | 62.3 GB/s (101.5%) | 42.5 GB/s (101.9%) | 47.2 GB/s (101.9%) |
+| tRFC1 600 | 73.4 ns (94.8%) | 63.5 GB/s (103.4%) | 43.6 GB/s (104.6%) | 48.4 GB/s (104.5%) |
+| tRFC1 510 (unstable) | 71.5 ns (92.4%) | 64.0 GB/s (104.2%) | 44.0 GB/s (105.5%) | 48.8 GB/s (105.4%) |
+| **tRFC1 600 + tREFI 32767 (current)** | **69.9 ns (90.3%)** | **65.0 GB/s (105.9%)** | **45.5 GB/s (109.1%)** | **50.1 GB/s (108.2%)** |
 
 ## GPU – AMD Radeon RX 9070 XT (XFX Swift Triple Fan Gaming Edition)
 | Item | Value |
