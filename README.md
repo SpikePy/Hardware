@@ -6,7 +6,7 @@
         - BIOS F14e (2026-10-19)
     - RAM: 2*16GB Patriot VIPER VENOM DDR5-6000 CL30 (PVV532G600C30K)
         - ICs: SK Hynix
-        - 6000 MT/s, FCLK 2100, 30-40-40-76, tRFC1 600 (200 ns), 1.35 V
+        - 6000 MT/s, FCLK 2100, 30-40-40-76, tRFC1 600 (200 ns), tREFI 32767 (10.9 µs), 1.35 V
     - Graphics Card: AMD Radeon RX 9070 XT (XFX Swift AMD Radeon RX 9070XT Triple Fan Gaming Edition)
         - VBIOS 113-EXT108832-100 (023.008.000.068, 2024-12-04)
         - Undervolt −75 mV, power limit 304 W (stock), no clock/memory OC

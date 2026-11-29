@@ -44,7 +44,7 @@ Fallback if CO −45 misbehaves: CO −40, or Curve Shaper −30 + CO −10.
 | Voltage | 1.35 V (EXPO) |
 | Primary timings | 30-40-40-76, tRC 117 |
 | tRFC1 | **600 (200 ns)** – stock 884 (295 ns); 510 (170 ns) passed tests but crashed after boot |
-| tREFI | 11677 (3.9 µs) – stock |
+| tREFI | **32767 (10.9 µs)** – stock 11677 (3.9 µs); set via AMD Overclocking menu (daily use pending) |
 | tWR | 90 |
 | Command rate / GDM | 1T / on |
 
@@ -54,8 +54,9 @@ Memory benchmark (latency = random access over 1 GiB; bandwidth = 16 threads):
 |---|---|---|---|---|
 | EXPO stock (tRFC1 884) | 77.4 ns | 61.4 GB/s | 41.7 GB/s | 46.3 GB/s |
 | tRFC1 750 | 75.2 ns | 62.3 GB/s | 42.5 GB/s | 47.2 GB/s |
-| **tRFC1 600 (current)** | **73.4 ns** | **63.5 GB/s** | **43.6 GB/s** | **48.4 GB/s** |
+| tRFC1 600 | 73.4 ns | 63.5 GB/s | 43.6 GB/s | 48.4 GB/s |
 | tRFC1 510 (unstable) | 71.5 ns | 64.0 GB/s | 44.0 GB/s | 48.8 GB/s |
+| **tRFC1 600 + tREFI 32767 (current)** | **69.9 ns** | **65.0 GB/s** | **45.5 GB/s** | **50.1 GB/s** |
 
 ## GPU – AMD Radeon RX 9070 XT (XFX Swift Triple Fan Gaming Edition)
 | Item | Value |
