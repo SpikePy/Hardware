@@ -1,6 +1,6 @@
 - Desktop ([tuning & settings](desktop-tuning.md))
     - CPU: AMD Ryzen 7 9800X3D (8 Core/16 Threads)
-        - Curve Optimizer −50 all-core, PBO default, max boost ~5.25 GHz
+        - Curve Optimizer −45 all-core, PBO default, max boost ~5.25 GHz
     - Cooler: NOCTUA NH-D15 G2 LBC
     - Mainboard: Gigabyte X870 Gaming WIFI6
         - BIOS F14e (2026-10-19)

@@ -1,6 +1,6 @@
 # Desktop – Tuning & Settings
 
-_Last updated: 2026-11-28 · OS: CachyOS (Linux 7.3) · values read live where possible_
+_Last updated: 2026-11-29 · OS: CachyOS (Linux 7.3) · values read live where possible_
 
 ## BIOS (Gigabyte X870 Gaming WIFI6)
 | Setting | Value | Note |
@@ -9,7 +9,7 @@ _Last updated: 2026-11-28 · OS: CachyOS (Linux 7.3) · values read live where p
 | EXPO | 6000 MT/s profile | |
 | FCLK | 2100 MHz | UCLK = MCLK = 3000 MHz (1:1) |
 | PBO | default | |
-| Curve Optimizer | −50 all-core | firmware clamps anything below −50 |
+| Curve Optimizer | −45 all-core | −50 crashed in daily use; firmware clamps anything below −50 |
 | Curve Shaper | 0 (all bands) | −30 tested stable |
 | Memory Context Restore | Auto | |
 | Integrated graphics | disabled | |
@@ -18,9 +18,9 @@ _Last updated: 2026-11-28 · OS: CachyOS (Linux 7.3) · values read live where p
 | Item | Value |
 |---|---|
 | Max boost | ~5.25 GHz (all cores reach 5.22–5.24 GHz single-core) |
-| Voltage | Curve Optimizer −50 (est. −150 to −250 mV vs. stock curve; Vcore not readable under Linux) |
-| All-core load (16 threads) | 83 W · 51 °C |
-| Peak (CPU + RAM + cache) | 96 W · 58 °C |
+| Voltage | Curve Optimizer −45 (est. −135 to −225 mV vs. stock curve; Vcore not readable under Linux) |
+| All-core load (16 threads) | 85 W · 55 °C |
+| Peak (CPU + RAM + cache) | 99 W · 61 °C |
 | Idle | ~31 W · 42 °C |
 | Cooler | Noctua NH-D15 G2 LBC |
 
@@ -30,10 +30,11 @@ Curve Optimizer / Shaper comparison (all-core load):
 |---|---|---|---|
 | CO −15 | 102 W | 61 °C | stable |
 | Curve Shaper −30, CO 0 | 92 W | 57 °C | stable incl. load changes |
-| CO −50 | 83 W | 51 °C | 1 crash + 1 shutdown hang on load change |
+| **CO −45 (current)** | 85 W | 55 °C | stable incl. load changes (daily use pending) |
+| CO −50 | 83 W | 51 °C | unstable in daily use: crashes/hangs at low or changing load, after resume |
 | Shaper −30 + CO −20 | ~81 W | ~48 °C | stable (limit) – CO −25 crashed |
 
-Fallback if CO −50 misbehaves: Curve Shaper −30 + CO −10, or CO −40.
+Fallback if CO −45 misbehaves: CO −40, or Curve Shaper −30 + CO −10.
 
 ## RAM – 2× 16 GB Patriot Viper Venom DDR5-6000 CL30 (PVV532G600C30K)
 | Item | Value |
