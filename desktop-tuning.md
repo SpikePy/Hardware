@@ -62,7 +62,7 @@ Memory benchmark (latency = random access over 1 GiB, lower is better; bandwidth
 | Item | Value |
 |---|---|
 | VBIOS | 113-EXT108832-100 (ver 023.008.000.068.000001, build 00131175, 2024-12-04) |
-| Voltage offset | −75 mV (LACT) |
+| Voltage offset | **−75 mV** (LACT; verified 12 min OCCT 3D Adaptive Ultra, 0 errors; +5.7% 4K Vulkan / −11 W avg vs. 0 mV; −120 mV froze, −150 mV threw 4 errors in OCCT) |
 | Power limit | 304 W (default; max 374 W) |
 | Clock offset | 0 MHz |
 | VRAM | 16 GB GDDR6, memory clock 1258 MHz (≈20 Gbps effective), no memory OC |
