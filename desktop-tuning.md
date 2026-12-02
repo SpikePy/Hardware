@@ -1,6 +1,6 @@
 # Desktop – Tuning & Settings
 
-_Last updated: 2026-11-29 · OS: CachyOS (Linux 7.3) · values read live where possible_
+_Last updated: 2026-12-02 · OS: CachyOS (Linux 7.3) · values read live where possible_
 
 ## BIOS (Gigabyte X870 Gaming WIFI6)
 | Setting | Value | Note |
@@ -44,7 +44,7 @@ Fallback if CO −45 misbehaves: CO −40, or Curve Shaper −30 + CO −10.
 | Voltage | 1.35 V (EXPO) |
 | Primary timings | 30-40-40-76, tRC 117 |
 | tRFC1 | **600 (200 ns)** – stock 884 (295 ns); 510 (170 ns) passed tests but crashed after boot |
-| tREFI | **32767 (10.9 µs)** – stock 11677 (3.9 µs); set via AMD Overclocking menu (daily use pending) |
+| tREFI | **32767 (10.9 µs)** – stock 11677 (3.9 µs); set via AMD Overclocking menu; stable in daily use 29.11.–02.12. + full re-test 02.12. |
 | tWR | 90 |
 | Command rate / GDM | 1T / on |
 
@@ -69,6 +69,15 @@ Memory benchmark (latency = random access over 1 GiB, lower is better; bandwidth
 | Power profile | VR (LACT, manual performance level) |
 | Link | PCIe 5.0 x16 |
 | Idle | ~29 W · ~36 °C, fans stopped (zero-RPM) |
+
+## Full-system test 2026-12-02 (CO −45, tREFI 32767, GPU −75 mV)
+| Test | Result |
+|---|---|
+| RAM 18 GB, CPU 16 threads, CPU+RAM+cache, 8× single core | ✅ 0 errors · CPU max 63 °C / 106 W |
+| GPU 4K full load 8 min | ✅ · hotspot 83 °C · 304 W (power limit) |
+| GPU load changes 30× (light ↔ heavy) | ✅ no GPU hang |
+| GPU + CPU + RAM combined 8 min | ✅ · ~400 W CPU+GPU · hotspot 83 °C, CPU 61 °C |
+| CPU load-change test | ✅ |
 
 ## Storage
 | Drive | Link |
