@@ -45,8 +45,10 @@ Fallback if CO −45 misbehaves: CO −40, or Curve Shaper −30 + CO −10.
 | Primary timings | 30-40-40-76, tRC 117 |
 | tRFC1 | **600 (200 ns)** – stock 884 (295 ns); 510 (170 ns) passed tests but crashed after boot |
 | tREFI | **32767 (10.9 µs)** – stock 11677 (3.9 µs); set via AMD Overclocking menu; stable in daily use 29.11.–02.12. + full re-test 02.12. |
+| tRDRDSCL / tWRWRSCL | **4 / 4** – stock 8 / 23; set 06.12. (AMD Overclocking menu), full test passed; no measurable gain |
 | tWR | 90 |
 | Command rate / GDM | 1T / on |
+| DIMM temperature | readable since 05.12. (`spd5118`, needs kernel param `acpi_enforce_resources=lax`) · idle ~36 °C · max **55 °C** in 6-min RAM stress (06.12.), ~48 °C in CPU/mixed load |
 
 Memory benchmark (latency = random access over 1 GiB, lower is better; bandwidth = 16 threads; `%` relative to EXPO stock = 100%):
 
@@ -56,7 +58,8 @@ Memory benchmark (latency = random access over 1 GiB, lower is better; bandwidth
 | tRFC1 750 | 75.2 ns (97.2%) | 62.3 GB/s (101.5%) | 42.5 GB/s (101.9%) | 47.2 GB/s (101.9%) |
 | tRFC1 600 | 73.4 ns (94.8%) | 63.5 GB/s (103.4%) | 43.6 GB/s (104.6%) | 48.4 GB/s (104.5%) |
 | tRFC1 510 (unstable) | 71.5 ns (92.4%) | 64.0 GB/s (104.2%) | 44.0 GB/s (105.5%) | 48.8 GB/s (105.4%) |
-| **tRFC1 600 + tREFI 32767 (current)** | **69.9 ns (90.3%)** | **65.0 GB/s (105.9%)** | **45.5 GB/s (109.1%)** | **50.1 GB/s (108.2%)** |
+| tRFC1 600 + tREFI 32767 | 69.9 ns (90.3%) | 65.0 GB/s (105.9%) | 45.5 GB/s (109.1%) | 50.1 GB/s (108.2%) |
+| **+ tRDRDSCL/tWRWRSCL 4/4 (current)** | **69.9 ns (90.3%)** | **65.1 GB/s (106.0%)** | **45.9 GB/s (110.1%)** | **50.5 GB/s (109.1%)** |
 
 ## GPU – AMD Radeon RX 9070 XT (XFX Swift Triple Fan Gaming Edition)
 | Item | Value |
