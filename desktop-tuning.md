@@ -45,7 +45,7 @@ Fallback if CO −45 misbehaves: CO −40, or Curve Shaper −30 + CO −10.
 | Primary timings | 30-40-40-76, tRC 117 |
 | tRFC1 | **600 (200 ns)** – stock 884 (295 ns); 510 (170 ns) passed tests but crashed after boot |
 | tREFI | **32767 (10.9 µs)** – stock 11677 (3.9 µs); set via AMD Overclocking menu; stable in daily use 29.11.–02.12. + full re-test 02.12. |
-| tRDRDSCL / tWRWRSCL | **4 / 4** – stock 8 / 23; set 06.12. (AMD Overclocking menu), full test passed; no measurable gain |
+| tRDRDSCL / tWRWRSCL | **4 / 4** – stock 8 / 23; set 06.12. (AMD Overclocking menu), full tests incl. GPU passed; no measurable gain |
 | tWR | 90 |
 | Command rate / GDM | 1T / on |
 | DIMM temperature | readable since 05.12. (`spd5118`, needs kernel param `acpi_enforce_resources=lax`) · idle ~36 °C · max **55 °C** in 6-min RAM stress (06.12.), ~48 °C in CPU/mixed load |
@@ -72,6 +72,15 @@ Memory benchmark (latency = random access over 1 GiB, lower is better; bandwidth
 | Power profile | VR (LACT, manual performance level) |
 | Link | PCIe 5.0 x16 |
 | Idle | ~29 W · ~36 °C, fans stopped (zero-RPM) |
+
+## Full-system test 2026-12-06 (+ tRDRDSCL/tWRWRSCL 4/4, kernel 7.3.7)
+| Test | Result |
+|---|---|
+| RAM 18 GB, CPU 16 threads, CPU+RAM+cache, 8× single core | ✅ 0 errors · CPU max 62 °C / 94 W · RAM max 52 °C |
+| GPU 4K full load 8 min | ✅ · hotspot 83 °C · 305 W · RAM 44 °C |
+| GPU load changes 30× (light ↔ heavy) | ✅ no GPU hang |
+| GPU + CPU + RAM combined 8 min | ✅ · hotspot 82 °C / 312 W, CPU 62 °C, RAM 46 °C |
+| CPU load-change test | ✅ |
 
 ## Full-system test 2026-12-02 (CO −45, tREFI 32767, GPU −75 mV)
 | Test | Result |
