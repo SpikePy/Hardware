@@ -658,7 +658,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /osmo\s+action\s*6/i,
-    url: './assets/images/device-drone.webp?v=2',
+    url: './assets/images/device-drone.webp?v=3',
     mode: 'contain',
     alt: 'DJI Osmo Action 6',
   },
