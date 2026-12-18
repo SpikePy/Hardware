@@ -18,9 +18,6 @@
             - Rode AI-1
             - CrinEar Protocol Max
             - CrinEar Protocol Micro
-        - Speaker:
-            - Genelec 8030C + 7050C (Subwoofer)
-            - Nubert nuPro SP-500
         - Headphones:
             - Wired:
                 - Sennheiser HD 480 Pro (Closed Back)
@@ -32,6 +29,9 @@
             - Wireless:
                 - Bose QuietComfort Earbuds II
                 - Anker Soundcore AeroClip 2
+        - Speaker:
+            - Genelec 8030C + 7050C (Subwoofer)
+            - Nubert nuPro SP-500
     - Power Supply: bequiet! STRAIGHT POWER 11 PLATINUM (E11-PT-850W)
     - Case: Fractal Design Epoch
 - Peripherials
