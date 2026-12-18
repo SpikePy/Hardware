@@ -599,12 +599,23 @@ code {
   aspect-ratio: 1 / 1;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+  min-height: 0;
 }
 
 .peripherals-grid .hw-card-media {
-  flex: 1 1 auto;
+  flex: 1 1 0;
   height: auto;
   min-height: 0;
+  overflow: hidden;
+  padding: 14px;
+}
+
+.peripherals-grid .hw-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 @media (max-width: 640px) {
@@ -1519,20 +1530,23 @@ code {
   aspect-ratio: 1 / 1;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+  min-height: 0;
 }
 
 .ecosystem-grid .hw-card-media {
-  flex: 1 1 auto;
+  flex: 1 1 0;
   height: auto;
   min-height: 0;
-  padding: 10px;
+  overflow: hidden;
+  padding: 14px;
 }
 
 .ecosystem-grid .hw-card-media img {
-  max-height: 100%;
-  max-width: 100%;
-  width: auto;
-  height: auto;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 @media (max-width: 640px) {
