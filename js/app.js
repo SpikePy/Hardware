@@ -208,28 +208,12 @@ function renderTeardown(model, tuning) {
 
   const chapters = [
     {
-      stage: 'case',
-      short: 'Case',
-      image: './assets/images/pc-case.png?v=24',
-      contain: true,
-      kicker: '01.1 / CHASSIS EXTERIOR',
-      action: 'OUTER SHELL',
-      title: d.case?.name || 'PC Chassis',
-      story:
-        'Mid-tower case with a perforated steel front mesh panel, triple front intake fans, and a solid steel side panel.',
-      specs: [
-        ...(d.case?.details.map((x) => x.text) || []),
-        'Front: Perforated steel mesh · 3× 120mm intake fans',
-        'Layout: Full-length bottom PSU shroud · tool-free panels',
-      ],
-    },
-    {
       stage: 'mainboard',
       short: 'Mainboard',
       image: './assets/images/pc-mainboard.png?v=21',
       contain: true,
-      kicker: '01.2 / CHASSIS OPENED',
-      action: 'BACKBONE IN FOCUS',
+      kicker: '01.1 / MAINBOARD',
+      action: 'AM5 PLATFORM',
       title: d.mainboard?.name || 'Mainboard',
       story:
         'ATX AM5 motherboard with grooved VRM heatsinks, armored PCIe 5.0 x16 slot, four DDR5 DIMM slots, and M.2 thermal guards.',
@@ -241,29 +225,12 @@ function renderTeardown(model, tuning) {
       ],
     },
     {
-      stage: 'cooler',
-      short: 'Cooler',
-      image: './assets/images/pc-cooler.jpg',
-      kicker: '01.3 / THERMAL TOWER',
-      action: 'DUAL-TOWER COOLING',
-      title: d.cooler?.name || 'CPU Cooler',
-      story:
-        'Dual-tower 8-heatpipe air cooler with dual speed-offset NF-A14x25r G2 140mm fans and a Low Base Convexity (LBC) base tailored for AM5.',
-      specs: [
-        ...(d.cooler?.details.map((x) => x.text) || []),
-        ...(tuning?.cpuSpecs?.['Idle'] ? [`Idle: ${tuning.cpuSpecs['Idle']}`] : []),
-        ...(tuning?.cpuSpecs?.['All-core load (16 threads)']
-          ? [`All-core load: ${tuning.cpuSpecs['All-core load (16 threads)']}`]
-          : []),
-      ],
-    },
-    {
       stage: 'cpu',
       short: 'CPU',
       image: './assets/images/pc-cpu.png?v=23',
       contain: true,
-      kicker: '01.4 / COOLER REMOVED',
-      action: 'NH-D15 G2 LIFTS OFF',
+      kicker: '01.2 / PROCESSOR',
+      action: '3D V-CACHE',
       title: d.cpu?.name || 'Processor',
       story:
         '8-core / 16-thread AM5 processor with 2nd-gen 3D V-Cache, running an all-core Curve Optimizer offset.',
@@ -280,7 +247,7 @@ function renderTeardown(model, tuning) {
       short: 'RAM',
       image: './assets/images/pc-ram.png?v=11',
       contain: true,
-      kicker: '01.5 / SYSTEM MEMORY',
+      kicker: '01.3 / SYSTEM MEMORY',
       action: 'SK HYNIX DDR5',
       title: d.ram?.name || 'System Memory',
       story:
@@ -297,7 +264,7 @@ function renderTeardown(model, tuning) {
       short: 'GPU',
       image: './assets/images/pc-gpu.png?v=14',
       contain: true,
-      kicker: '01.6 / GRAPHICS ENGINE',
+      kicker: '01.4 / GRAPHICS ENGINE',
       action: 'TRIPLE-FAN RDNA 4',
       title: d.gpu?.name || 'Graphics Card',
       story:
@@ -313,7 +280,7 @@ function renderTeardown(model, tuning) {
       short: 'Storage',
       image: './assets/images/pc-storage.png?v=10',
       contain: true,
-      kicker: '01.7 / NVME ARRAY',
+      kicker: '01.5 / NVME ARRAY',
       action: 'PCIE 5.0 M.2 DUO',
       title:
         d.storage?.name && d.storage.name.toLowerCase() !== 'storage'
@@ -325,6 +292,39 @@ function renderTeardown(model, tuning) {
         'Two 4 TB Samsung 9100 PRO M.2 NVMe drives (system drive on PCIe 5.0 x4, data drive on PCIe 4.0 x2).',
       specs: [
         ...(d.storage?.details.map((x) => x.text) || []),
+      ],
+    },
+    {
+      stage: 'cooler',
+      short: 'Cooler',
+      image: './assets/images/pc-cooler.jpg',
+      kicker: '01.6 / THERMAL TOWER',
+      action: 'DUAL-TOWER COOLING',
+      title: d.cooler?.name || 'CPU Cooler',
+      story:
+        'Dual-tower 8-heatpipe air cooler with dual speed-offset NF-A14x25r G2 140mm fans and a Low Base Convexity (LBC) base tailored for AM5.',
+      specs: [
+        ...(d.cooler?.details.map((x) => x.text) || []),
+        ...(tuning?.cpuSpecs?.['Idle'] ? [`Idle: ${tuning.cpuSpecs['Idle']}`] : []),
+        ...(tuning?.cpuSpecs?.['All-core load (16 threads)']
+          ? [`All-core load: ${tuning.cpuSpecs['All-core load (16 threads)']}`]
+          : []),
+      ],
+    },
+    {
+      stage: 'case',
+      short: 'Case',
+      image: './assets/images/pc-case.png?v=24',
+      contain: true,
+      kicker: '01.7 / CHASSIS',
+      action: 'SOLID MID-TOWER',
+      title: d.case?.name || 'PC Chassis',
+      story:
+        'Mid-tower case with a perforated steel front mesh panel, triple front intake fans, and a solid steel side panel.',
+      specs: [
+        ...(d.case?.details.map((x) => x.text) || []),
+        'Front: Perforated steel mesh · 3× 120mm intake fans',
+        'Layout: Full-length bottom PSU shroud · tool-free panels',
       ],
     },
     {
