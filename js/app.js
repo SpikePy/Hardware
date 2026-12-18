@@ -209,8 +209,8 @@ function renderTeardown(model, tuning) {
     {
       stage: 'case',
       short: 'Case',
-      image: './assets/images/pc-case.jpg',
-      kicker: '03.1 / CHASSIS EXTERIOR',
+      image: './assets/images/pc-case.jpg?v=20',
+      kicker: '01.1 / CHASSIS EXTERIOR',
       action: 'OUTER SHELL',
       title: d.case?.name || 'PC Chassis',
       story:
@@ -224,8 +224,9 @@ function renderTeardown(model, tuning) {
     {
       stage: 'mainboard',
       short: 'Mainboard',
-      image: './assets/images/pc-mainboard.jpg',
-      kicker: '03.2 / CHASSIS OPENED',
+      image: './assets/images/pc-mainboard.png?v=20',
+      contain: true,
+      kicker: '01.2 / CHASSIS OPENED',
       action: 'BACKBONE IN FOCUS',
       title: d.mainboard?.name || 'Mainboard',
       story:
@@ -241,7 +242,7 @@ function renderTeardown(model, tuning) {
       stage: 'cooler',
       short: 'Cooler',
       image: './assets/images/pc-cooler.jpg',
-      kicker: '03.3 / THERMAL TOWER',
+      kicker: '01.3 / THERMAL TOWER',
       action: 'DUAL-TOWER COOLING',
       title: d.cooler?.name || 'CPU Cooler',
       story:
@@ -258,12 +259,13 @@ function renderTeardown(model, tuning) {
       stage: 'cpu',
       short: 'CPU',
       image: './assets/images/pc-cpu.jpg',
-      kicker: '03.4 / COOLER REMOVED',
+      kicker: '01.4 / COOLER REMOVED',
       action: 'NH-D15 G2 LIFTS OFF',
       title: d.cpu?.name || 'Processor',
       story:
         '8-core / 16-thread AM5 processor with 2nd-gen 3D V-Cache, running an all-core Curve Optimizer offset.',
       specs: [
+        'Official spec: 4.7 GHz base / 5.2 GHz max boost · 120 W TDP · 96 MB L3',
         ...(d.cpu?.details.map((x) => x.text) || []),
         ...(tuning?.cpuSpecs?.['Peak (CPU + RAM + cache)']
           ? [`Peak load: ${tuning.cpuSpecs['Peak (CPU + RAM + cache)']}`]
@@ -275,7 +277,7 @@ function renderTeardown(model, tuning) {
       short: 'RAM',
       image: './assets/images/pc-ram.png?v=11',
       contain: true,
-      kicker: '03.5 / SYSTEM MEMORY',
+      kicker: '01.5 / SYSTEM MEMORY',
       action: 'SK HYNIX DDR5',
       title: d.ram?.name || 'System Memory',
       story:
@@ -292,7 +294,7 @@ function renderTeardown(model, tuning) {
       short: 'GPU',
       image: './assets/images/pc-gpu.png?v=14',
       contain: true,
-      kicker: '03.6 / GRAPHICS ENGINE',
+      kicker: '01.6 / GRAPHICS ENGINE',
       action: 'TRIPLE-FAN RDNA 4',
       title: d.gpu?.name || 'Graphics Card',
       story:
@@ -308,7 +310,7 @@ function renderTeardown(model, tuning) {
       short: 'Storage',
       image: './assets/images/pc-storage.png?v=10',
       contain: true,
-      kicker: '03.7 / NVME ARRAY',
+      kicker: '01.7 / NVME ARRAY',
       action: 'PCIE 5.0 M.2 DUO',
       title:
         d.storage?.name && d.storage.name.toLowerCase() !== 'storage'
@@ -326,7 +328,7 @@ function renderTeardown(model, tuning) {
       stage: 'psu',
       short: 'PSU',
       image: './assets/images/pc-psu.jpg',
-      kicker: '03.8 / POWER DELIVERY',
+      kicker: '01.8 / POWER DELIVERY',
       action: '850W PLATINUM',
       title: d.psu?.name || 'Power Supply',
       story:
@@ -511,19 +513,19 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /rode\s+ai-?1/i,
-    url: 'https://edge.rode.com/images/page/1854/modules/4012/RODE_AI-1_FRONT_1080x1080.png',
+    url: './assets/images/audio-rode-ai1.png?v=20',
     mode: 'contain',
     alt: 'Rode AI-1 USB Audio Interface',
   },
   {
     match: /protocol\s+max/i,
-    url: './assets/images/audio-protocol_max.png',
+    url: './assets/images/audio-protocol_max.png?v=20',
     mode: 'contain',
     alt: 'CrinEar Protocol Max',
   },
   {
     match: /protocol\s+micro/i,
-    url: './assets/images/audio-protocol_micro.png',
+    url: './assets/images/audio-protocol_micro.png?v=20',
     mode: 'contain',
     alt: 'CrinEar Protocol Micro',
   },

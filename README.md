@@ -62,6 +62,6 @@
     - OS: CachyOS
     - Desktop: GNOME
     - Browser: Vivaldi
+    - Mail: Thunderbird
     - Gaming: Steam
     - Notes: Obsidian
-    - Mail: Thunderbird
