@@ -210,7 +210,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'case',
       short: 'Case',
-      image: './assets/images/pc-case.png?v=22',
+      image: './assets/images/pc-case.png?v=24',
       contain: true,
       kicker: '01.1 / CHASSIS EXTERIOR',
       action: 'OUTER SHELL',
@@ -900,6 +900,31 @@ function initStackedFocusStage(chapters) {
       if (idx >= 0) {
         e.preventDefault();
         jumpToIndex(idx);
+      }
+    });
+  });
+
+  // CPU photo variant switcher (1 / 2 / 3) in the left navigation
+  const cpuVariants = [
+    './assets/images/pc-cpu.png?v=23',
+    './assets/images/pc-cpu-v2.png?v=24',
+    './assets/images/pc-cpu-v3.png?v=24',
+  ];
+  const cpuIdx = stepEls.findIndex((el) => el.dataset.stage === 'cpu');
+  const cpuStageImg = layerEls[cpuIdx]?.querySelector('img');
+  const cpuOverviewImg = overviewTiles[cpuIdx]?.querySelector('img');
+  const cpuVarBtns = [...document.querySelectorAll('.cpu-var-btn[data-cpu-variant]')];
+
+  cpuVarBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const vIdx = Number(btn.dataset.cpuVariant);
+      const src = cpuVariants[vIdx];
+      if (!src) return;
+      cpuVarBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+      if (cpuStageImg) cpuStageImg.src = src;
+      if (cpuOverviewImg) cpuOverviewImg.src = src;
+      if (cpuIdx >= 0 && activeIdx !== cpuIdx) {
+        jumpToIndex(cpuIdx);
       }
     });
   });
