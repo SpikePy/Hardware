@@ -572,10 +572,10 @@ const OFFICIAL_DEVICE_IMAGES = [
     alt: 'CrinEar Protocol Micro',
   },
   {
-    match: /hd\s*490\s*pro|sennheiser/i,
-    url: './assets/images/headphones-hd490.webp',
+    match: /hd\s*480\s*pro|sennheiser/i,
+    url: './assets/images/headphones-hd480.webp',
     mode: 'contain',
-    alt: 'Sennheiser HD 490 Pro (Open Back)',
+    alt: 'Sennheiser HD 480 Pro (Closed Back)',
   },
   {
     match: /crinear\s+reference/i,
@@ -622,7 +622,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   // Ecosystem
   {
     match: /nothing\s+phone\s*\(?3\)?/i,
-    url: './assets/images/device-phone.webp',
+    url: './assets/images/device-phone.webp?v=2',
     mode: 'contain',
     alt: 'Nothing Phone (3) Black',
   },
@@ -634,7 +634,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /galaxy\s+tab\s+a11/i,
-    url: './assets/images/device-tablet.webp',
+    url: './assets/images/device-tablet.webp?v=2',
     mode: 'contain',
     alt: 'Samsung Galaxy Tab A11+ Grau',
   },
@@ -652,19 +652,19 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /dji\s+mini\s*4k/i,
-    url: './assets/images/device-camera.webp',
+    url: './assets/images/device-camera.webp?v=2',
     mode: 'contain',
     alt: 'DJI Mini 4K',
   },
   {
     match: /osmo\s+action\s*6/i,
-    url: './assets/images/device-drone.webp',
+    url: './assets/images/device-drone.webp?v=2',
     mode: 'contain',
     alt: 'DJI Osmo Action 6',
   },
   {
     match: /tuxedo\s+infinitybook/i,
-    url: './assets/images/device-laptop.webp?v=2',
+    url: './assets/images/device-laptop.webp?v=3',
     mode: 'contain',
     alt: 'TUXEDO InfinityBook Pro AMD Gen10',
   },

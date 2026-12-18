@@ -21,7 +21,7 @@
         - Speaker: Genelec 8030C + 7050C (Subwoofer)
         - Headphones:
             - Wired:
-                - Sennheiser HD 490 Pro (Open Back)
+                - Sennheiser HD 480 Pro (Closed Back)
                 - CrinEar Reference
                 - CrinEar Daybreak
                 - CrinEar Nightfall
