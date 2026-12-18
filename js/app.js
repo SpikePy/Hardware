@@ -541,6 +541,12 @@ const OFFICIAL_DEVICE_IMAGES = [
     alt: 'Herman Miller Aeron Black',
   },
   {
+    match: /flexispot|\bdesk\b/i,
+    url: './assets/images/peripheral-desk.webp',
+    mode: 'contain',
+    alt: 'FlexiSpot Basic Standing Desk (White Frame, Maple Tabletop)',
+  },
+  {
     match: /quest\s*3|meta\s+quest/i,
     url: './assets/images/peripheral-quest3.webp',
     mode: 'contain',

@@ -42,7 +42,7 @@
         - Ports: DisplayPort 2.1 · HDMI 2.1 · USB-C
     - Mouse: Logitech PRO X SUPERLIGHT 2
     - Keyaboard: Razer DeathStalker V2 Pro (LowProfile, Lineare Optical Switches, TKL, US-Layout)
-    - Desk:
+    - Desk: FlexiSpot Basic (White Frame, Maple Wood Tabletop, 100 × 60 cm)
     - Chair: Herman Miller Aeron
     - VR: Meta Quest 3
 - Laptops: TUXEDO InfinityBook Pro AMD Gen10 (Infinity Gray)
