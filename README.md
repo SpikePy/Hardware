@@ -38,6 +38,7 @@
     - Keyaboard: Razer DeathStalker V2 Pro (LowProfile, Lineare Optical Switches, TKL, US-Layout)
     - Desk:
     - Chair: Herman Miller Aeron
+    - VR: Meta Quest 3
 - Laptops: TUXEDO InfinityBook Pro AMD Gen10
     - AMD Ryzen AI 300
     - 32GB RAM
@@ -52,5 +53,15 @@
     - Kindle Paperwhite (11. Generation)
     - XTEINK X4 Pro
 - Consoles: Steam Deck (OLED 512GB)
+- Controllers:
+    - Steam Controller
+    - 2× Xbox Wireless Controller (Orange & Pink)
 - Actioncam: DJI Osmo Action 6
 - Drone: DJI Mini 4K
+- Software
+    - OS: CachyOS
+    - Desktop: GNOME
+    - Browser: Vivaldi
+    - Gaming: Steam
+    - Notes: Obsidian
+    - Mail: Thunderbird

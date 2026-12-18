@@ -1,0 +1,14 @@
+# GitLab Pages deployment — auto-syncs README.md & desktop-tuning.md into js/data.js
+pages:
+  image: node:22-alpine
+  stage: deploy
+  script:
+    - node scripts/sync-data.mjs
+    - mkdir -p public
+    - cp index.html README.md desktop-tuning.md public/
+    - cp -r css js assets public/
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

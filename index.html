@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpikePy · Hardware Architecture</title>
+  <meta
+    name="description"
+    content="Interactive stacked-layer hardware teardown and parallax showcase powered live by README.md."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Mobile Header (visible <= 980px) -->
+  <header class="mobile-bar">
+    <a href="#top" class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-text">SPIKEPY <span class="muted">/ HARDWARE</span></span>
+    </a>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <!-- Fixed Left Sidebar Navigation -->
+  <aside class="sidebar-nav" id="sidebarNav" aria-label="Primary Navigation">
+    <a href="#top" class="brand sidebar-brand">
+      <span class="brand-dot"></span>
+      <span class="brand-text">SPIKEPY <span class="muted">/ HW</span></span>
+    </a>
+
+    <nav class="sidebar-links" id="sidebarLinks">
+      <a href="#top" class="side-link is-active" data-section="top">
+        <span class="mono">00</span><span>Overview</span>
+      </a>
+      <a href="#outer-setup" class="side-link" data-section="outer-setup">
+        <span class="mono">01</span><span>Peripherals</span>
+      </a>
+      <a href="#audio-studio" class="side-link" data-section="audio-studio">
+        <span class="mono">02</span><span>Audio</span>
+      </a>
+      <a href="#pc-teardown" class="side-link" data-section="pc-teardown">
+        <span class="mono">03</span><span>Desktop</span>
+      </a>
+      <div class="side-sublinks" id="sideSublinks">
+        <a href="#pc-teardown" data-toc-stage="case">Case</a>
+        <a href="#pc-teardown" data-toc-stage="mainboard">Mainboard</a>
+        <a href="#pc-teardown" data-toc-stage="cooler">Cooler</a>
+        <a href="#pc-teardown" data-toc-stage="cpu">CPU</a>
+        <a href="#pc-teardown" data-toc-stage="ram">RAM</a>
+        <a href="#pc-teardown" data-toc-stage="gpu">GPU</a>
+        <a href="#pc-teardown" data-toc-stage="storage">Storage</a>
+        <a href="#pc-teardown" data-toc-stage="psu">PSU</a>
+      </div>
+      <a href="#telemetry" class="side-link" data-section="telemetry">
+        <span class="mono">04</span><span>Tuning</span>
+      </a>
+      <a href="#ecosystem" class="side-link" data-section="ecosystem">
+        <span class="mono">05</span><span>Other Devices</span>
+      </a>
+      <a href="#software" class="side-link" data-section="software">
+        <span class="mono">06</span><span>Software</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="source-pill" id="openSourceBtn" type="button" title="Inspect live README.md ground truth">
+        <span class="live-dot"></span>
+        <span>README.md</span>
+      </button>
+    </div>
+  </aside>
+
+  <main class="page-main">
+  <!-- ACT 0: HERO — OUTSIDE OVERVIEW -->
+  <section class="hero" id="top">
+    <div class="parallax-bg" data-parallax="0.32">
+      <img src="./assets/images/battlestation-hero.jpg" alt="Minimalist dark battlestation desk setup" />
+      <div class="hero-vignette"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="eyebrow">
+        <span class="mono">OUTSIDE → INSIDE</span>
+        <span class="divider">·</span>
+        <span class="mono" id="heroCount">LOADING INVENTORY…</span>
+      </div>
+      <h1 class="hero-title">
+        Hardware<br />
+        <span class="gradient-text">Overview.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Desktop workstation, peripherals, audio setup, and portable devices — loaded live from <code>README.md</code> and <code>desktop-tuning.md</code>.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#pc-teardown" class="btn btn-primary">Desktop Components</a>
+        <a href="#outer-setup" class="btn btn-ghost">Peripherals ↓</a>
+      </div>
+
+      <div class="hero-highlights" id="heroHighlights"></div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span class="mono">SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ACT I: OUTER SETUP (PERIPHERALS) -->
+  <section class="section" id="outer-setup">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-index mono">01 / PERIPHERALS</span>
+        <h2>Desk &amp; Peripherals</h2>
+        <p class="section-lead">
+          Display, input devices, and seating — parsed from the Peripherals section of <code>README.md</code>.
+        </p>
+      </div>
+
+      <div class="peripherals-grid" id="peripheralsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ACT I-B: AUDIO STUDIO (PARALLAX FEATURE) -->
+  <section class="section section-audio" id="audio-studio">
+    <div class="parallax-banner">
+      <div class="parallax-bg" data-parallax="0.22">
+        <img src="./assets/images/audio-studio.jpg" alt="Audiophile studio speakers, open-back headphones, and audio interface" />
+        <div class="banner-overlay"></div>
+      </div>
+      <div class="container banner-inner reveal">
+        <span class="section-index mono">02 / AUDIO</span>
+        <h2>Audio</h2>
+        <p class="section-lead">
+          Audio interfaces, studio monitors, subwoofer, headphones, and IEMs. Hover or click any device to preview it.
+        </p>
+      </div>
+    </div>
+
+    <div class="container audio-container">
+      <div class="audio-grid" id="audioGrid"></div>
+    </div>
+  </section>
+
+  <!-- ACT II: STACKED HARDWARE LAYER TEARDOWN -->
+  <section class="teardown-section" id="pc-teardown">
+    <div class="teardown-layout">
+      <!-- Sticky Stacked Image Stage -->
+      <div class="stage-column">
+        <div class="stage-sticky">
+          <div class="stack-stage" id="stackStage" aria-label="Stacked Desktop Hardware Layers"></div>
+
+          <!-- Top HUD Badge -->
+          <div class="stage-hud-top">
+            <div class="hud-badge">
+              <span class="hud-pulse"></span>
+              <span class="mono" id="stageActiveLabel">CHASSIS · FRACTAL DESIGN EPOCH</span>
+            </div>
+            <div class="hud-hint mono" id="stageDepthCounter">LAYER 01 / 08</div>
+          </div>
+
+          <!-- Bottom HUD Controls -->
+          <div class="stage-hud-bottom">
+            <div class="stage-pills" id="stagePills" role="tablist" aria-label="Hardware Layer Focus"></div>
+            <div class="stage-actions">
+              <button type="button" class="hud-btn hud-btn-accent" id="btnFanStack" title="Fan out all hardware layers">Stack View</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scrolling Story Steps -->
+      <div class="steps-column" id="teardownSteps"></div>
+    </div>
+
+    <!-- Any Extra Unmapped Desktop Components Added to README.md -->
+    <div class="container" id="extraDesktopContainer" hidden>
+      <div class="extra-desktop-box">
+        <span class="mono">ADDITIONAL DESKTOP HARDWARE IN README.MD</span>
+        <div class="extra-desktop-grid" id="extraDesktopGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACT III: LIVE TUNING & BENCHMARK TELEMETRY -->
+  <section class="section section-telemetry" id="telemetry">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-index mono">04 / TUNING &amp; BENCHMARKS</span>
+        <h2>Desktop Tuning &amp; Stability</h2>
+        <p class="section-lead" id="telemetryMeta">
+          BIOS settings, memory latency progression, and stress-test results parsed from <code>desktop-tuning.md</code>.
+        </p>
+      </div>
+
+      <div class="telemetry-grid">
+        <div class="telemetry-card reveal" id="ramBenchCard">
+          <div class="card-kicker mono">DDR5 MEMORY TUNING</div>
+          <h3>Latency &amp; Bandwidth Progression</h3>
+          <div class="bench-list" id="ramBenchList"></div>
+        </div>
+
+        <div class="telemetry-card reveal" id="cpuTuningCard">
+          <div class="card-kicker mono">RYZEN 7 9800X3D · CURVE OPTIMIZER</div>
+          <h3>Thermal &amp; Power Efficiency</h3>
+          <div class="bench-list" id="cpuTuningList"></div>
+        </div>
+      </div>
+
+      <div class="telemetry-card stability-card reveal" id="stabilityCard">
+        <div class="card-kicker mono" id="stabilityTitle">FULL-SYSTEM STABILITY VERIFICATION</div>
+        <div class="stability-grid" id="stabilityGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACT IV: PORTABLE COMPUTE & FIELD GEAR -->
+  <section class="section section-ecosystem" id="ecosystem">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-index mono">05 / PORTABLE &amp; MOBILE</span>
+        <h2>Other Devices</h2>
+        <p class="section-lead">
+          Laptop, Raspberry Pi, handheld console, phone, watch, tablet, e-readers, camera, and drone from <code>README.md</code>.
+        </p>
+      </div>
+
+      <div class="ecosystem-grid" id="ecosystemGrid"></div>
+    </div>
+  </section>
+
+  <!-- ACT V: SOFTWARE -->
+  <section class="section section-software" id="software">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-index mono">06 / SOFTWARE</span>
+        <h2>Software</h2>
+        <p class="section-lead">
+          Operating system and desktop environment — parsed from <code>README.md</code>.
+        </p>
+      </div>
+      <div class="software-grid" id="softwareGrid"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-text">SPIKEPY <span class="muted">/ HARDWARE</span></div>
+        <p class="footer-note">
+          Static GitHub Pages site · 100% ground truth loaded live from
+          <a href="./README.md" target="_blank" rel="noopener">README.md</a> &amp;
+          <a href="./desktop-tuning.md" target="_blank" rel="noopener">desktop-tuning.md</a>.
+        </p>
+      </div>
+      <div class="footer-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="footerSourceBtn">Inspect Raw README.md</button>
+        <a href="https://github.com/SpikePy/Hardware" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">GitHub Repo ↗</a>
+      </div>
+    </div>
+  </footer>
+  </main>
+
+  <!-- Ground Truth Source Drawer -->
+  <div class="drawer-backdrop" id="sourceDrawer" hidden>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer-header">
+        <div>
+          <span class="mono drawer-kicker">LIVE GROUND TRUTH</span>
+          <h3 id="drawerTitle">README.md</h3>
+        </div>
+        <button type="button" class="drawer-close" id="closeSourceBtn" aria-label="Close">✕</button>
+      </div>
+      <pre class="drawer-code" id="rawReadmeCode">Loading…</pre>
+    </div>
+  </div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
