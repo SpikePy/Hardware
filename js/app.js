@@ -646,7 +646,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /controllers|steam\s+controller|xbox/i,
-    url: './assets/images/device-controllers.webp',
+    url: './assets/images/device-controllers.webp?v=2',
     mode: 'contain',
     alt: 'Steam Controller (2026) & Xbox Wireless Controllers (Orange & Pink)',
   },
@@ -676,7 +676,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /kindle\s+paperwhite|ebook/i,
-    url: './assets/images/device-kindle.webp',
+    url: './assets/images/device-kindle.webp?v=2',
     mode: 'contain',
     alt: 'Kindle Paperwhite (11th Gen)',
   },
