@@ -298,7 +298,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'cooler',
       short: 'Cooler',
-      image: './assets/images/pc-cooler.webp?v=2',
+      image: './assets/images/pc-cooler.webp?v=3',
       contain: true,
       kicker: '01.6 / THERMAL TOWER',
       action: 'DUAL-TOWER COOLING',
@@ -316,7 +316,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'psu',
       short: 'PSU',
-      image: './assets/images/pc-psu.webp',
+      image: './assets/images/pc-psu.webp?v=2',
       contain: true,
       kicker: '01.7 / POWER DELIVERY',
       action: '850W PLATINUM',
