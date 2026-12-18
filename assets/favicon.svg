@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#151923"/>
+      <stop offset="100%" stop-color="#080a0e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3b462"/>
+      <stop offset="100%" stop-color="#d97724"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#262c38" stroke-width="2"/>
+  <!-- Minimalist CPU / Silicon Die -->
+  <g stroke="#647087" stroke-width="2.2" stroke-linecap="round">
+    <line x1="22" y1="12" x2="22" y2="17"/>
+    <line x1="32" y1="12" x2="32" y2="17"/>
+    <line x1="42" y1="12" x2="42" y2="17"/>
+    <line x1="22" y1="47" x2="22" y2="52"/>
+    <line x1="32" y1="47" x2="32" y2="52"/>
+    <line x1="42" y1="47" x2="42" y2="52"/>
+    <line x1="12" y1="22" x2="17" y2="22"/>
+    <line x1="12" y1="32" x2="17" y2="32"/>
+    <line x1="12" y1="42" x2="17" y2="42"/>
+    <line x1="47" y1="22" x2="52" y2="22"/>
+    <line x1="47" y1="32" x2="52" y2="32"/>
+    <line x1="47" y1="42" x2="52" y2="42"/>
+  </g>
+  <rect x="17" y="17" width="30" height="30" rx="6" fill="#10141c" stroke="url(#accent)" stroke-width="2.4"/>
+  <rect x="24" y="24" width="16" height="16" rx="3" fill="url(#accent)"/>
+</svg>
