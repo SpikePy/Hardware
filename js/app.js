@@ -618,7 +618,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /steam\s+deck/i,
-    url: './assets/images/device-steamdeck.png?v=5',
+    url: './assets/images/device-steamdeck.png?v=26',
     mode: 'contain',
     alt: 'Steam Deck OLED',
   },
