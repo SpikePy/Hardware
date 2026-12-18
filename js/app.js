@@ -567,7 +567,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /protocol\s+micro/i,
-    url: './assets/images/audio-protocol_micro.webp',
+    url: './assets/images/audio-protocol_micro.webp?v=2',
     mode: 'contain',
     alt: 'CrinEar Protocol Micro',
   },
