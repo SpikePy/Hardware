@@ -40,28 +40,8 @@ function escapeHtml(str) {
 function renderHero(model) {
   const countEl = document.getElementById('heroCount');
   if (countEl) {
-    countEl.textContent = `${model.counts} TRACKED ITEMS · LIVE FROM README.MD`;
+    countEl.textContent = `${model.counts} TRACKED ITEMS`;
   }
-
-  const highlightsEl = document.getElementById('heroHighlights');
-  if (!highlightsEl) return;
-
-  const display = model.peripherals.find((p) => /display|monitor/i.test(p.category));
-  const picks = [
-    { k: 'Processor', v: model.desktop.cpu?.name || '—' },
-    { k: 'Memory', v: model.desktop.ram?.name || '—' },
-    { k: 'Graphics', v: model.desktop.gpu?.name?.split('(')[0].trim() || '—' },
-  ];
-
-  highlightsEl.innerHTML = picks
-    .map(
-      (p) => `
-      <div class="highlight-pill">
-        <span class="k">${escapeHtml(p.k)}</span>
-        <span class="v">${escapeHtml(p.v)}</span>
-      </div>`
-    )
-    .join('');
 }
 
 /**

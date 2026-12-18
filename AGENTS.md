@@ -24,7 +24,7 @@ This file documents the architecture, sync workflow, user preferences, and hardw
   - Navigation lives on the **left side** (`228px` fixed sidebar on desktop; collapsible drawer on mobile `<= 980px`), not in a top navbar.
   - Live **scroll-spy** highlights the currently visible main section (`00 Overview` through `06 Software`) with an amber indicator bar, and highlights the exact active desktop component (`Case` through `PSU`) in the nested sub-list while scrolling through `#pc-teardown`.
 - **Understated, factual wording:** Avoid hype or catchy marketing copy. Keep headings and descriptions concise and technical.
-- **Hero top strip:** Shows **Processor**, **Memory**, and **Graphics** in wide cards (no Case and no Monitor in the top highlight strip).
+- **Minimal hero section:** Keep the top hero clean (title + item count + scroll cue only — no subtitle, no action buttons, no summary stat boxes).
 - **No emoji icons on cards** and **no unit count badges** (e.g., `1 UNIT` / `8 UNITS`) in the Audio section.
 - **No procedural 3D / WebGL renderings:** Never use Three.js or procedural 3D meshes. Use high-resolution product images stacked in a full-viewport stage (`100vw × 100vh`) with frosted-glass spec cards floating on the left.
 - **Snappy scroll transitions with long dwell time:** In `computeScrollProgress()` (`js/app.js`), keep each teardown image locked in 100% crisp focus for ~70% of its scroll span (`0..0.35` and `0.65..1.0`) and transition smoothly during the middle ~30% (`0.35..0.65`). Do not combine `transform-style: preserve-3d` with `filter: blur()`.
