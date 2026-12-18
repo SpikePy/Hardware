@@ -2,7 +2,7 @@
 // Do not edit manually — update README.md / desktop-tuning.md and run: node scripts/sync-data.mjs
 
 window.__HARDWARE_DATA__ = {
-  RAW_README: "- Desktop ([tuning & settings](desktop-tuning.md))\n    - CPU: AMD Ryzen 7 9800X3D (8 Core/16 Threads)\n        - Curve Optimizer −45 all-core, PBO default, max boost ~5.25 GHz\n    - Cooler: NOCTUA NH-D15 G2 LBC\n    - Mainboard: Gigabyte X870 Gaming WIFI6\n        - BIOS F14e (2026-10-19)\n    - RAM: 2*16GB Patriot VIPER VENOM DDR5-6000 CL30 (PVV532G600C30K)\n        - ICs: SK Hynix\n        - 6000 MT/s, FCLK 2100, 30-40-40-76, tRFC1 600 (200 ns), tREFI 32767 (10.9 µs), tRDRDSCL/tWRWRSCL 4/4, 1.35 V\n    - Graphics Card: AMD Radeon RX 9070 XT (XFX Swift AMD Radeon RX 9070XT Triple Fan Gaming Edition)\n        - VBIOS 113-EXT108832-100 (023.008.000.068, 2024-12-04)\n        - Undervolt −75 mV, power limit 304 W (stock), no clock/memory OC\n    - Storage:\n        - SSD 1: Samsung SSD 9100 PRO 4TB\n        - SSD 2: Samsung SSD 9100 PRO 4TB\n    - Audio\n        - Interfaces:\n            - Rode AI-1\n            - CrinEar Protocol Max\n            - CrinEar Protocol Micro\n        - Speaker: Genelec 8030C + 7050C (Subwoofer)\n        - Headphones:\n            - Wired:\n                - Sennheiser HD 490 Pro (Open Back)\n                - CrinEar Reference\n                - CrinEar Daybreak\n                - CrinEar Nightfall\n                - 7HZ x Crinacle Zero: 2\n                - Moondrop Chu 2\n            - Wireless:\n                - Bose QuietComfort Earbuds II\n                - Anker Soundcore AeroClip 2\n    - Power Supply: bequiet! STRAIGHT POWER 11 PLATINUM (E11-PT-850W)\n    - Case: Fractal Design Epoch\n- Peripherials\n    - Display: AOC AG276UZD (27\" 4K OLED)\n    - Mouse: Logitech PRO X SUPERLIGHT 2\n    - Keyaboard: Razer DeathStalker V2 Pro (LowProfile, Lineare Optical Switches, TKL, US-Layout)\n    - Desk:\n    - Chair: Herman Miller Aeron\n    - VR: Meta Quest 3\n- Laptops: TUXEDO InfinityBook Pro AMD Gen10\n    - AMD Ryzen AI 300\n    - 32GB RAM\n    - 1TB SSD\n- Raspberry Pi 5 (8GB)\n    - SSD 1: Crucial E100 2TB\n    (-  SSD 2: Samsung SSD 980 PRO 2TB)\n- Smartphones: Nothing Phone (3)\n- SmartWatch: Garmin Instinct 3 (50 mm, Solar, Tactical Edition)\n- Tablets: GALAXY TAB A11+ (128GB WIFI GRAU)\n- eBook:\n    - Kindle Paperwhite (11. Generation)\n    - XTEINK X4 Pro\n- Consoles: Steam Deck (OLED 512GB)\n- Controllers:\n    - Steam Controller\n    - 2× Xbox Wireless Controller (Orange & Pink)\n- Actioncam: DJI Osmo Action 6\n- Drone: DJI Mini 4K\n- Software\n    - OS: CachyOS\n    - Desktop: GNOME\n    - Browser: Vivaldi\n    - Mail: Thunderbird\n    - Gaming: Steam\n    - Notes: Obsidian\n",
+  RAW_README: "- Desktop ([tuning & settings](desktop-tuning.md))\n    - CPU: AMD Ryzen 7 9800X3D (8 Core/16 Threads)\n        - Curve Optimizer −45 all-core, PBO default, max boost ~5.25 GHz\n    - Cooler: NOCTUA NH-D15 G2 LBC\n    - Mainboard: Gigabyte X870 Gaming WIFI6\n        - BIOS F14e (2026-10-19)\n    - RAM: 2*16GB Patriot VIPER VENOM DDR5-6000 CL30 (PVV532G600C30K)\n        - ICs: SK Hynix\n        - 6000 MT/s, FCLK 2100, 30-40-40-76, tRFC1 600 (200 ns), tREFI 32767 (10.9 µs), tRDRDSCL/tWRWRSCL 4/4, 1.35 V\n    - Graphics Card: AMD Radeon RX 9070 XT (XFX Swift AMD Radeon RX 9070XT Triple Fan Gaming Edition)\n        - VBIOS 113-EXT108832-100 (023.008.000.068, 2024-12-04)\n        - Undervolt −75 mV, power limit 304 W (stock), no clock/memory OC\n    - Storage:\n        - SSD 1: Samsung SSD 9100 PRO 4TB\n        - SSD 2: Samsung SSD 9100 PRO 4TB\n    - Audio\n        - Interfaces:\n            - Rode AI-1\n            - CrinEar Protocol Max\n            - CrinEar Protocol Micro\n        - Speaker: Genelec 8030C + 7050C (Subwoofer)\n        - Headphones:\n            - Wired:\n                - Sennheiser HD 490 Pro (Open Back)\n                - CrinEar Reference\n                - CrinEar Daybreak\n                - CrinEar Nightfall\n                - 7HZ x Crinacle Zero: 2\n                - Moondrop Chu 2\n            - Wireless:\n                - Bose QuietComfort Earbuds II\n                - Anker Soundcore AeroClip 2\n    - Power Supply: bequiet! STRAIGHT POWER 11 PLATINUM (E11-PT-850W)\n    - Case: Fractal Design Epoch\n- Peripherials\n    - Display: AOC AG276UZD (27\" 4K OLED)\n        - Resolution: 3840 × 2160 (4K UHD)\n        - Refresh Rate: 240 Hz\n        - Panel: 27\" QD-OLED · 0.03 ms GtG · DisplayHDR True Black 400\n        - Ports: DisplayPort 2.1 · HDMI 2.1 · USB-C\n    - Mouse: Logitech PRO X SUPERLIGHT 2\n    - Keyaboard: Razer DeathStalker V2 Pro (LowProfile, Lineare Optical Switches, TKL, US-Layout)\n    - Desk:\n    - Chair: Herman Miller Aeron\n    - VR: Meta Quest 3\n- Laptops: TUXEDO InfinityBook Pro AMD Gen10\n    - AMD Ryzen AI 300\n    - 32GB RAM\n    - 1TB SSD\n- Raspberry Pi 5 (8GB)\n    - SSD 1: Crucial E100 2TB\n    (-  SSD 2: Samsung SSD 980 PRO 2TB)\n- Smartphones: Nothing Phone (3)\n- SmartWatch: Garmin Instinct 3 (50 mm, Solar, Tactical Edition)\n- Tablets: GALAXY TAB A11+ (128GB WIFI GRAU)\n- eBook:\n    - Kindle Paperwhite (11. Generation)\n    - XTEINK X4 Pro\n- Consoles: Steam Deck (OLED 512GB)\n- Controllers:\n    - Steam Controller\n    - 2× Xbox Wireless Controller (Orange & Pink)\n- Actioncam: DJI Osmo Action 6\n- Drone: DJI Mini 4K\n- Software\n    - OS: CachyOS\n    - Desktop: GNOME\n    - Browser: Vivaldi\n    - Mail: Thunderbird\n    - Gaming: Steam\n    - Notes: Obsidian\n",
   HARDWARE_MODEL: {
   "rawTree": [
     {
@@ -408,7 +408,52 @@ window.__HARDWARE_DATA__ = {
           "key": "Display",
           "value": "AOC AG276UZD (27\" 4K OLED)",
           "notes": [],
-          "children": [],
+          "children": [
+            {
+              "raw": "Resolution: 3840 × 2160 (4K UHD)",
+              "label": "Resolution",
+              "key": "Resolution",
+              "value": "3840 × 2160 (4K UHD)",
+              "notes": [],
+              "children": [],
+              "links": [],
+              "optional": false,
+              "indent": 8
+            },
+            {
+              "raw": "Refresh Rate: 240 Hz",
+              "label": "Refresh Rate",
+              "key": "Refresh Rate",
+              "value": "240 Hz",
+              "notes": [],
+              "children": [],
+              "links": [],
+              "optional": false,
+              "indent": 8
+            },
+            {
+              "raw": "Panel: 27\" QD-OLED · 0.03 ms GtG · DisplayHDR True Black 400",
+              "label": "Panel",
+              "key": "Panel",
+              "value": "27\" QD-OLED · 0.03 ms GtG · DisplayHDR True Black 400",
+              "notes": [],
+              "children": [],
+              "links": [],
+              "optional": false,
+              "indent": 8
+            },
+            {
+              "raw": "Ports: DisplayPort 2.1 · HDMI 2.1 · USB-C",
+              "label": "Ports",
+              "key": "Ports",
+              "value": "DisplayPort 2.1 · HDMI 2.1 · USB-C",
+              "notes": [],
+              "children": [],
+              "links": [],
+              "optional": false,
+              "indent": 8
+            }
+          ],
           "links": [],
           "optional": false,
           "indent": 4
@@ -968,7 +1013,24 @@ window.__HARDWARE_DATA__ = {
     {
       "category": "Display",
       "name": "AOC AG276UZD (27\" 4K OLED)",
-      "details": [],
+      "details": [
+        {
+          "text": "Resolution: 3840 × 2160 (4K UHD)",
+          "optional": false
+        },
+        {
+          "text": "Refresh Rate: 240 Hz",
+          "optional": false
+        },
+        {
+          "text": "Panel: 27\" QD-OLED · 0.03 ms GtG · DisplayHDR True Black 400",
+          "optional": false
+        },
+        {
+          "text": "Ports: DisplayPort 2.1 · HDMI 2.1 · USB-C",
+          "optional": false
+        }
+      ],
       "empty": false
     },
     {
@@ -1223,7 +1285,7 @@ window.__HARDWARE_DATA__ = {
       "details": []
     }
   ],
-  "counts": 59
+  "counts": 63
 },
   TUNING_DATA: {
   "metaLine": "Last updated: 2026-12-02 · OS: CachyOS (Linux 7.3) · values read live where possible",

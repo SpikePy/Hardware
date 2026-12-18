@@ -59,6 +59,7 @@ function renderPeripherals(model) {
             .join('')}</ul>`
         : '';
 
+      const isFeaturedDisplay = item.category.toLowerCase() === 'display' && !item.empty;
       const media = !item.empty ? findOfficialDeviceImage(item) : null;
       const mediaClass =
         media?.mode === 'contain'
@@ -71,6 +72,22 @@ function renderPeripherals(model) {
             media.alt
           )}" loading="lazy" onerror="this.parentElement.remove()" /></div>`
         : '';
+
+      if (isFeaturedDisplay) {
+        return `
+        <article class="hw-card hw-card-featured reveal">
+          <div class="hw-featured-media">
+            ${mediaHtml}
+          </div>
+          <div class="hw-featured-body">
+            <div class="hw-card-top">
+              <span class="hw-tag">${escapeHtml(item.category)}</span>
+            </div>
+            <h3>${escapeHtml(item.name)}</h3>
+            ${detailsHtml}
+          </div>
+        </article>`;
+      }
 
       return `
         <article class="hw-card reveal ${item.empty ? 'is-empty' : ''}">

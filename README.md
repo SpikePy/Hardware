@@ -34,6 +34,10 @@
     - Case: Fractal Design Epoch
 - Peripherials
     - Display: AOC AG276UZD (27" 4K OLED)
+        - Resolution: 3840 × 2160 (4K UHD)
+        - Refresh Rate: 240 Hz
+        - Panel: 27" QD-OLED · 0.03 ms GtG · DisplayHDR True Black 400
+        - Ports: DisplayPort 2.1 · HDMI 2.1 · USB-C
     - Mouse: Logitech PRO X SUPERLIGHT 2
     - Keyaboard: Razer DeathStalker V2 Pro (LowProfile, Lineare Optical Switches, TKL, US-Layout)
     - Desk:
