@@ -138,6 +138,20 @@
 
   <!-- 01: STACKED DESKTOP HARDWARE TEARDOWN -->
   <section class="teardown-section" id="pc-teardown">
+    <!-- Static 4x2 Component Overview Grid above the full-viewport scroll stage -->
+    <div class="desktop-overview">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono">01 / DESKTOP</span>
+          <h2>Desktop Components</h2>
+          <p class="section-lead">
+            Click any component to jump directly into its full-screen view below, or scroll to inspect each layer.
+          </p>
+        </div>
+        <div class="desktop-overview-grid" id="desktopOverviewGrid"></div>
+      </div>
+    </div>
+
     <div class="teardown-layout">
       <!-- Sticky Stacked Image Stage -->
       <div class="stage-column">
@@ -156,9 +170,6 @@
           <!-- Bottom HUD Controls -->
           <div class="stage-hud-bottom">
             <div class="stage-pills" id="stagePills" role="tablist" aria-label="Hardware Layer Focus"></div>
-            <div class="stage-actions">
-              <button type="button" class="hud-btn hud-btn-accent" id="btnFanStack" title="Fan out all hardware layers">Stack View</button>
-            </div>
           </div>
         </div>
       </div>

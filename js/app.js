@@ -201,6 +201,7 @@ function renderAudio(model) {
 function renderTeardown(model, tuning) {
   const stepsEl = document.getElementById('teardownSteps');
   const pillsEl = document.getElementById('stagePills');
+  const overviewGridEl = document.getElementById('desktopOverviewGrid');
   if (!stepsEl || !pillsEl) return;
 
   const d = model.desktop;
@@ -370,6 +371,23 @@ function renderTeardown(model, tuning) {
         )}</button>`
     )
     .join('');
+
+  if (overviewGridEl) {
+    overviewGridEl.innerHTML = chapters
+      .map(
+        (ch, idx) => `
+        <button type="button" class="overview-tile reveal" data-overview-index="${idx}">
+          <div class="overview-tile-media${ch.contain ? ' is-contain' : ''}">
+            <img src="${escapeHtml(ch.image)}" alt="${escapeHtml(ch.title)}" loading="lazy" />
+          </div>
+          <div class="overview-tile-meta">
+            <span class="overview-tile-cat">${String(idx + 1).padStart(2, '0')} · ${escapeHtml(ch.short)}</span>
+            <span class="overview-tile-name" title="${escapeHtml(ch.title)}">${escapeHtml(ch.title)}</span>
+          </div>
+        </button>`
+      )
+      .join('');
+  }
 
   // Render any extra desktop entries that may be added to README.md later
   const extraContainer = document.getElementById('extraDesktopContainer');
@@ -820,7 +838,6 @@ function initReveals() {
  * layer peeling, depth-of-field focus, subtle mouse tilt, and fanned stack view.
  */
 function initStackedFocusStage(chapters) {
-  const sectionEl = document.getElementById('pc-teardown');
   const stageEl = document.getElementById('stackStage');
   if (!stageEl || !chapters.length) return;
 
@@ -848,42 +865,33 @@ function initStackedFocusStage(chapters) {
 
   const stepEls = [...document.querySelectorAll('.teardown-step')];
   const pillEls = [...document.querySelectorAll('.stage-pill')];
+  const overviewTiles = [...document.querySelectorAll('[data-overview-index]')];
   const sideSubLinks = [...document.querySelectorAll('#sideSublinks [data-toc-stage]')];
   const activeLabelEl = document.getElementById('stageActiveLabel');
   const depthCounterEl = document.getElementById('stageDepthCounter');
-  const btnFanStack = document.getElementById('btnFanStack');
 
-  let isFanned = false;
   let currentProgress = 0;
   let activeIdx = -1;
 
-  const setFanned = (next) => {
-    isFanned = next;
-    stageEl.classList.toggle('is-fanned', isFanned);
-    sectionEl?.classList.toggle('is-fanned-mode', isFanned);
-    btnFanStack?.classList.toggle('is-active', isFanned);
-    renderStack(currentProgress);
-  };
-
   const jumpToIndex = (idx) => {
-    if (isFanned) setFanned(false);
     const targetStep = stepEls[idx];
     if (targetStep) {
       targetStep.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
   };
 
-  layerEls.forEach((layer, idx) => {
-    layer.addEventListener('click', () => {
-      if (isFanned) jumpToIndex(idx);
-    });
-  });
-
   pillEls.forEach((pill, idx) => {
     pill.addEventListener('click', () => jumpToIndex(idx));
   });
 
-  // Top hero TOC direct component links
+  overviewTiles.forEach((tile) => {
+    tile.addEventListener('click', () => {
+      const idx = Number(tile.dataset.overviewIndex);
+      if (!Number.isNaN(idx)) jumpToIndex(idx);
+    });
+  });
+
+  // Left sidebar direct component links
   document.querySelectorAll('[data-toc-stage]').forEach((link) => {
     link.addEventListener('click', (e) => {
       const targetStage = link.dataset.tocStage;
@@ -894,8 +902,6 @@ function initStackedFocusStage(chapters) {
       }
     });
   });
-
-  btnFanStack?.addEventListener('click', () => setFanned(!isFanned));
 
   // Compute continuous scroll progress (0 .. N-1) based on step card centers vs viewport center
   const computeScrollProgress = () => {
@@ -941,13 +947,6 @@ function initStackedFocusStage(chapters) {
       if (depthCounterEl) {
         depthCounterEl.textContent = `LAYER ${String(activeIdx + 1).padStart(2, '0')} / ${String(n).padStart(2, '0')}`;
       }
-    }
-
-    if (isFanned) {
-      layerEls.forEach((layer, i) => {
-        layer.classList.toggle('is-focused', i === activeIdx);
-      });
-      return;
     }
 
     layerEls.forEach((layer, i) => {
