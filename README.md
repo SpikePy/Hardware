@@ -43,10 +43,12 @@
     - Desk:
     - Chair: Herman Miller Aeron
     - VR: Meta Quest 3
-- Laptops: TUXEDO InfinityBook Pro AMD Gen10
-    - AMD Ryzen AI 300
-    - 32GB RAM
-    - 1TB SSD
+- Laptops: TUXEDO InfinityBook Pro AMD Gen10 (Infinity Gray)
+    - CPU: AMD Ryzen AI 9 365 (10 Cores / 20 Threads, max. 5.0 GHz, 34 MB Cache)
+    - Display: Omnia Display · 3K (2880 × 1800) · 16:10 · 120 Hz · 500 nits
+    - RAM: 32 GB (2× 16 GB) DDR5-5600 Kingston
+    - Storage: 1 TB WD_Black SN7100 (NVMe PCIe 4.0)
+    - Keyboard: EN-US ANSI (international), backlit with TUX Super key
 - Raspberry Pi 5 (8GB)
     - SSD 1: Crucial E100 2TB
     (-  SSD 2: Samsung SSD 980 PRO 2TB)
