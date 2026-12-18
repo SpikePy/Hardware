@@ -615,6 +615,7 @@ code {
 .peripherals-grid .hw-card-media img {
   width: 100%;
   height: 100%;
+  max-height: none;
   object-fit: contain;
 }
 
@@ -1550,6 +1551,7 @@ code {
 .ecosystem-grid .hw-card-media img {
   width: 100%;
   height: 100%;
+  max-height: none;
   object-fit: contain;
 }
 
