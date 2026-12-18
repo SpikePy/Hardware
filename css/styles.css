@@ -1540,7 +1540,7 @@ code {
   height: auto;
   min-height: 0;
   overflow: hidden;
-  padding: 14px;
+  padding: 4px;
 }
 
 .ecosystem-grid .hw-card-media img {

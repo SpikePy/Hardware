@@ -622,7 +622,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   // Ecosystem
   {
     match: /nothing\s+phone\s*\(?3\)?/i,
-    url: './assets/images/device-phone.webp?v=2',
+    url: './assets/images/device-phone.webp?v=3',
     mode: 'contain',
     alt: 'Nothing Phone (3) Black',
   },
