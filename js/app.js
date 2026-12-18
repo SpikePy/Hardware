@@ -524,13 +524,13 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /superlight\s*2|logitech\s+pro\s+x/i,
-    url: './assets/images/peripheral-mouse.webp',
+    url: './assets/images/peripheral-mouse.webp?v=2',
     mode: 'contain',
     alt: 'Logitech G PRO X SUPERLIGHT 2 Black',
   },
   {
     match: /deathstalker\s+v2\s+pro/i,
-    url: './assets/images/keyboard-razer.webp',
+    url: './assets/images/keyboard-razer.webp?v=2',
     mode: 'contain',
     alt: 'Razer DeathStalker V2 Pro TKL',
   },
