@@ -555,7 +555,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /nubert|sp-?500/i,
-    url: './assets/images/audio-nubert.webp?v=2',
+    url: './assets/images/audio-nubert.webp?v=3',
     mode: 'contain',
     alt: 'Nubert nuPro SP-500 Floorstanding Speakers',
   },
