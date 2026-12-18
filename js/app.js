@@ -541,7 +541,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /crinear\s+daybreak/i,
-    url: './assets/images/audio-daybreak.png?v=16',
+    url: './assets/images/audio-daybreak.png?v=17',
     mode: 'contain',
     alt: 'CrinEar Daybreak',
   },
