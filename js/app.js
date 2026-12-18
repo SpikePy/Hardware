@@ -524,7 +524,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /superlight\s*2|logitech\s+pro\s+x/i,
-    url: './assets/images/peripheral-mouse.webp?v=2',
+    url: './assets/images/peripheral-mouse.webp?v=3',
     mode: 'contain',
     alt: 'Logitech G PRO X SUPERLIGHT 2 Black',
   },
