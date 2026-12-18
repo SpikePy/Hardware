@@ -34,7 +34,7 @@ This file documents the architecture, sync workflow, user preferences, hardware-
   6. `05 Software` (concise essentials: `OS: CachyOS`, `Desktop: GNOME`, `Browser: Vivaldi`, `Mail: Thunderbird`, `Gaming: Steam`, `Notes: Obsidian`)
   7. `06 Other Devices` (2 square cards per row, `aspect-ratio: 1 / 1`, matching Peripherals)
 - **Understated, factual wording:** Avoid hype or catchy marketing copy. Keep headings and descriptions concise and technical.
-- **Minimal hero section:** Keep the top hero clean (`INSIDE → OUTSIDE` eyebrow + item count + `Hardware Overview.` title + scroll cue only).
+- **Minimal hero section:** Keep the top hero clean (`Hardware Overview.` title + scroll cue only — no eyebrow, no item count, no subtitle, no action buttons).
 - **No emoji icons on cards** and **no procedural 3D / WebGL renderings**.
 - **Snappy scroll transitions with long dwell time:** In `computeScrollProgress()` (`js/app.js`), keep each teardown image locked in 100% crisp focus for ~70% of its scroll span (`0..0.35` and `0.65..1.0`) and transition smoothly during the middle ~30% (`0.35..0.65`). Do not combine `transform-style: preserve-3d` with `filter: blur()`.
 
