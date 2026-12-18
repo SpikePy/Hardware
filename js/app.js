@@ -688,7 +688,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /kindle\s+paperwhite|ebook/i,
-    url: './assets/images/device-kindle.webp?v=2',
+    url: './assets/images/device-kindle.webp?v=3',
     mode: 'contain',
     alt: 'Kindle Paperwhite (11th Gen)',
   },
