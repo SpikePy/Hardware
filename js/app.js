@@ -529,8 +529,8 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /hd\s*490\s*pro|sennheiser/i,
-    url: './assets/images/headphones-hd490.jpg',
-    mode: 'cover',
+    url: './assets/images/headphones-hd490.png?v=18',
+    mode: 'contain',
     alt: 'Sennheiser HD 490 Pro (Open Back)',
   },
   {
