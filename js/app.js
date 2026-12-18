@@ -658,7 +658,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /dji\s+mini\s*4k/i,
-    url: './assets/images/device-camera.webp?v=6',
+    url: './assets/images/device-camera.webp?v=7',
     mode: 'contain',
     alt: 'DJI Mini 4K',
   },
