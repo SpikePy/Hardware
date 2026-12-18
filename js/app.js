@@ -297,7 +297,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'cooler',
       short: 'Cooler',
-      image: './assets/images/pc-cooler.png?v=29',
+      image: './assets/images/pc-cooler.png?v=30',
       contain: true,
       kicker: '01.6 / THERMAL TOWER',
       action: 'DUAL-TOWER COOLING',
