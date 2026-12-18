@@ -664,7 +664,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /tuxedo\s+infinitybook/i,
-    url: './assets/images/device-laptop.webp',
+    url: './assets/images/device-laptop.webp?v=2',
     mode: 'contain',
     alt: 'TUXEDO InfinityBook Pro AMD Gen10',
   },
