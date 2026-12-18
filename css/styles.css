@@ -609,7 +609,7 @@ code {
   height: auto;
   min-height: 0;
   overflow: hidden;
-  padding: 14px;
+  padding: 24px;
 }
 
 .peripherals-grid .hw-card-media img {
@@ -1544,7 +1544,7 @@ code {
   height: auto;
   min-height: 0;
   overflow: hidden;
-  padding: 4px;
+  padding: 28px 24px;
 }
 
 .ecosystem-grid .hw-card-media img {
