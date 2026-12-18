@@ -210,7 +210,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'case',
       short: 'Case',
-      image: './assets/images/pc-case.png?v=21',
+      image: './assets/images/pc-case.png?v=22',
       contain: true,
       kicker: '01.1 / CHASSIS EXTERIOR',
       action: 'OUTER SHELL',
