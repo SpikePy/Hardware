@@ -316,7 +316,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'psu',
       short: 'PSU',
-      image: './assets/images/pc-psu.webp?v=2',
+      image: './assets/images/pc-psu.webp?v=3',
       contain: true,
       kicker: '01.7 / POWER DELIVERY',
       action: '850W PLATINUM',
