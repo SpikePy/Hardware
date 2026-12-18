@@ -573,7 +573,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /hd\s*480\s*pro|sennheiser/i,
-    url: './assets/images/headphones-hd480.webp?v=2',
+    url: './assets/images/headphones-hd480.webp?v=3',
     mode: 'contain',
     alt: 'Sennheiser HD 480 Pro (Closed Back)',
   },
