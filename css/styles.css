@@ -338,8 +338,8 @@ code {
   position: relative;
   min-height: 100vh;
   display: flex;
-  align-items: center;
-  padding: calc(var(--nav-h) + 48px) 0 84px;
+  align-items: flex-start;
+  padding: clamp(56px, 9vh, 108px) 0 84px;
   overflow: hidden;
 }
 
