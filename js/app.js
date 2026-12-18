@@ -710,7 +710,13 @@ function renderEcosystem(model) {
           .join('')}</ul>`
       : '';
 
-    const title = item.name || (item.details.length ? `${item.details.length} Devices` : item.category);
+    const title =
+      item.name ||
+      (/ebook/i.test(item.category)
+        ? 'E-Readers'
+        : /controller/i.test(item.category)
+        ? 'Game Controllers'
+        : item.category);
     const tag =
       item.category && item.category !== title
         ? item.category
