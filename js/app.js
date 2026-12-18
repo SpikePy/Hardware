@@ -208,28 +208,11 @@ function renderTeardown(model, tuning) {
 
   const chapters = [
     {
-      stage: 'mainboard',
-      short: 'Mainboard',
-      image: './assets/images/pc-mainboard.png?v=21',
-      contain: true,
-      kicker: '01.1 / MAINBOARD',
-      action: 'AM5 PLATFORM',
-      title: d.mainboard?.name || 'Mainboard',
-      story:
-        'ATX AM5 motherboard with grooved VRM heatsinks, armored PCIe 5.0 x16 slot, four DDR5 DIMM slots, and M.2 thermal guards.',
-      specs: [
-        ...(d.mainboard?.details.map((x) => x.text) || []),
-        ...(tuning?.cpuSpecs?.['All-core load (16 threads)']
-          ? [`Platform OS: ${tuning.metaLine}`]
-          : []),
-      ],
-    },
-    {
       stage: 'cpu',
       short: 'CPU',
       image: './assets/images/pc-cpu.png?v=23',
       contain: true,
-      kicker: '01.2 / PROCESSOR',
+      kicker: '01.1 / PROCESSOR',
       action: '3D V-CACHE',
       title: d.cpu?.name || 'Processor',
       story:
@@ -247,7 +230,7 @@ function renderTeardown(model, tuning) {
       short: 'RAM',
       image: './assets/images/pc-ram.png?v=11',
       contain: true,
-      kicker: '01.3 / SYSTEM MEMORY',
+      kicker: '01.2 / SYSTEM MEMORY',
       action: 'SK HYNIX DDR5',
       title: d.ram?.name || 'System Memory',
       story:
@@ -256,6 +239,23 @@ function renderTeardown(model, tuning) {
         ...(d.ram?.details.map((x) => x.text) || []),
         ...(tuning?.ramSpecs?.['DIMM temperature']
           ? [`Thermals: ${tuning.ramSpecs['DIMM temperature'].split('·').slice(1).join('·').trim()}`]
+          : []),
+      ],
+    },
+    {
+      stage: 'mainboard',
+      short: 'Mainboard',
+      image: './assets/images/pc-mainboard.png?v=21',
+      contain: true,
+      kicker: '01.3 / MAINBOARD',
+      action: 'AM5 PLATFORM',
+      title: d.mainboard?.name || 'Mainboard',
+      story:
+        'ATX AM5 motherboard with grooved VRM heatsinks, armored PCIe 5.0 x16 slot, four DDR5 DIMM slots, and M.2 thermal guards.',
+      specs: [
+        ...(d.mainboard?.details.map((x) => x.text) || []),
+        ...(tuning?.cpuSpecs?.['All-core load (16 threads)']
+          ? [`Platform OS: ${tuning.metaLine}`]
           : []),
       ],
     },
@@ -312,11 +312,25 @@ function renderTeardown(model, tuning) {
       ],
     },
     {
+      stage: 'psu',
+      short: 'PSU',
+      image: './assets/images/pc-psu.jpg',
+      kicker: '01.7 / POWER DELIVERY',
+      action: '850W PLATINUM',
+      title: d.psu?.name || 'Power Supply',
+      story:
+        '850 W 80 PLUS Platinum fully modular power supply with low-noise fan and wire-bar grille.',
+      specs: [
+        ...(d.psu?.details.map((x) => x.text) || []),
+        'Efficiency: 80 PLUS Platinum · Fully Modular · 850 W',
+      ],
+    },
+    {
       stage: 'case',
       short: 'Case',
       image: './assets/images/pc-case.png?v=24',
       contain: true,
-      kicker: '01.7 / CHASSIS',
+      kicker: '01.8 / CHASSIS',
       action: 'SOLID MID-TOWER',
       title: d.case?.name || 'PC Chassis',
       story:
@@ -325,20 +339,6 @@ function renderTeardown(model, tuning) {
         ...(d.case?.details.map((x) => x.text) || []),
         'Front: Perforated steel mesh · 3× 120mm intake fans',
         'Layout: Full-length bottom PSU shroud · tool-free panels',
-      ],
-    },
-    {
-      stage: 'psu',
-      short: 'PSU',
-      image: './assets/images/pc-psu.jpg',
-      kicker: '01.8 / POWER DELIVERY',
-      action: '850W PLATINUM',
-      title: d.psu?.name || 'Power Supply',
-      story:
-        '850 W 80 PLUS Platinum fully modular power supply with low-noise fan and wire-bar grille.',
-      specs: [
-        ...(d.psu?.details.map((x) => x.text) || []),
-        'Efficiency: 80 PLUS Platinum · Fully Modular · 850 W',
       ],
     },
   ];
