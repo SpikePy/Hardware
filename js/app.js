@@ -640,7 +640,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /steam\s+deck/i,
-    url: './assets/images/device-steamdeck.webp',
+    url: './assets/images/device-steamdeck.webp?v=2',
     mode: 'contain',
     alt: 'Steam Deck OLED',
   },
