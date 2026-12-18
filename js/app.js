@@ -211,7 +211,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'cpu',
       short: 'CPU',
-      image: './assets/images/pc-cpu.webp',
+      image: './assets/images/pc-cpu.webp?v=2',
       contain: true,
       kicker: '01.1 / PROCESSOR',
       action: '3D V-CACHE',
@@ -229,7 +229,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'ram',
       short: 'RAM',
-      image: './assets/images/pc-ram.webp',
+      image: './assets/images/pc-ram.webp?v=2',
       contain: true,
       kicker: '01.2 / SYSTEM MEMORY',
       action: 'SK HYNIX DDR5',
@@ -246,7 +246,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'gpu',
       short: 'GPU',
-      image: './assets/images/pc-gpu.webp',
+      image: './assets/images/pc-gpu.webp?v=2',
       contain: true,
       kicker: '01.3 / GRAPHICS ENGINE',
       action: 'TRIPLE-FAN RDNA 4',
