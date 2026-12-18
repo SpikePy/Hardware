@@ -645,6 +645,12 @@ const OFFICIAL_DEVICE_IMAGES = [
     alt: 'Garmin Instinct 3 Solar Tactical 50mm',
   },
   {
+    match: /casio|bx5600|g-shock/i,
+    url: './assets/images/device-casio.webp',
+    mode: 'contain',
+    alt: 'Casio G-Shock GW-BX5600-1A1 (Black, Negative Display)',
+  },
+  {
     match: /galaxy\s+tab\s+a11/i,
     url: './assets/images/device-tablet.webp?v=2',
     mode: 'contain',

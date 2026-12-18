@@ -56,6 +56,7 @@
     (-  SSD 2: Samsung SSD 980 PRO 2TB)
 - Smartphones: Nothing Phone (3)
 - SmartWatch: Garmin Instinct 3 (50 mm, Solar, Tactical Edition)
+- Watch: Casio G-Shock GW-BX5600-1A1 (Black, Negative Display)
 - Tablets: GALAXY TAB A11+ (128GB WIFI GRAU)
 - eBook:
     - Kindle Paperwhite (11. Generation)
