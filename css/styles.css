@@ -595,43 +595,6 @@ code {
   gap: 18px;
 }
 
-.hw-card-featured {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: minmax(280px, 1.15fr) 1fr;
-  gap: 32px;
-  align-items: center;
-  padding: 28px 32px;
-}
-
-.hw-featured-media .hw-card-media {
-  margin-bottom: 0;
-  height: 290px;
-}
-
-.hw-featured-body h3 {
-  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
-  margin: 12px 0 14px;
-}
-
-.hw-featured-body .hw-detail-list {
-  display: grid;
-  gap: 8px;
-  font-size: 0.96rem;
-}
-
-@media (max-width: 760px) {
-  .hw-card-featured {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    padding: 22px;
-  }
-
-  .hw-featured-media .hw-card-media {
-    height: 220px;
-  }
-}
-
 .hw-card {
   position: relative;
   padding: 24px;
@@ -954,7 +917,7 @@ code {
 
 .desktop-overview-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 

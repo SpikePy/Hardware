@@ -52,6 +52,7 @@ function renderPeripherals(model) {
   if (!grid) return;
 
   grid.innerHTML = model.peripherals
+    .filter((item) => item.category.toLowerCase() !== 'display')
     .map((item) => {
       const detailsHtml = item.details.length
         ? `<ul class="hw-detail-list">${item.details
@@ -59,7 +60,6 @@ function renderPeripherals(model) {
             .join('')}</ul>`
         : '';
 
-      const isFeaturedDisplay = item.category.toLowerCase() === 'display' && !item.empty;
       const media = !item.empty ? findOfficialDeviceImage(item) : null;
       const mediaClass =
         media?.mode === 'contain'
@@ -72,22 +72,6 @@ function renderPeripherals(model) {
             media.alt
           )}" loading="lazy" onerror="this.parentElement.remove()" /></div>`
         : '';
-
-      if (isFeaturedDisplay) {
-        return `
-        <article class="hw-card hw-card-featured reveal">
-          <div class="hw-featured-media">
-            ${mediaHtml}
-          </div>
-          <div class="hw-featured-body">
-            <div class="hw-card-top">
-              <span class="hw-tag">${escapeHtml(item.category)}</span>
-            </div>
-            <h3>${escapeHtml(item.name)}</h3>
-            ${detailsHtml}
-          </div>
-        </article>`;
-      }
 
       return `
         <article class="hw-card reveal ${item.empty ? 'is-empty' : ''}">
@@ -358,6 +342,25 @@ function renderTeardown(model, tuning) {
         ...(d.case?.details.map((x) => x.text) || []),
         'Front: Perforated steel mesh · 3× 120mm intake fans',
         'Layout: Full-length bottom PSU shroud · tool-free panels',
+      ],
+    },
+    {
+      stage: 'display',
+      short: 'Display',
+      image: './assets/images/peripheral-monitor.webp',
+      contain: true,
+      kicker: '01.9 / DISPLAY',
+      action: '4K 240HZ QD-OLED',
+      title: model.peripherals.find((p) => p.category.toLowerCase() === 'display')?.name || 'AOC AG276UZD (27" 4K OLED)',
+      story:
+        '27-inch 4K UHD QD-OLED monitor with 240 Hz refresh rate, 0.03 ms GtG response time, and DisplayHDR True Black 400.',
+      specs: [
+        ...(model.peripherals.find((p) => p.category.toLowerCase() === 'display')?.details.map((x) => x.text) || [
+          'Resolution: 3840 × 2160 (4K UHD)',
+          'Refresh Rate: 240 Hz',
+          'Panel: 27" QD-OLED · 0.03 ms GtG · DisplayHDR True Black 400',
+          'Ports: DisplayPort 2.1 · HDMI 2.1 · USB-C',
+        ]),
       ],
     },
   ];
