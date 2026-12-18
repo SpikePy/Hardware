@@ -628,7 +628,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /garmin\s+instinct\s*3/i,
-    url: './assets/images/device-garmin.webp',
+    url: './assets/images/device-garmin.webp?v=2',
     mode: 'contain',
     alt: 'Garmin Instinct 3 Solar Tactical 50mm',
   },
