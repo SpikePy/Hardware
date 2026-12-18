@@ -260,7 +260,8 @@ function renderTeardown(model, tuning) {
     {
       stage: 'cpu',
       short: 'CPU',
-      image: './assets/images/pc-cpu.jpg',
+      image: './assets/images/pc-cpu.png?v=23',
+      contain: true,
       kicker: '01.4 / COOLER REMOVED',
       action: 'NH-D15 G2 LIFTS OFF',
       title: d.cpu?.name || 'Processor',
