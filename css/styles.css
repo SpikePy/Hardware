@@ -896,7 +896,10 @@ code {
 
 .audio-preview {
   position: relative;
-  height: 230px;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -907,6 +910,7 @@ code {
   height: 100%;
   max-height: none;
   aspect-ratio: auto;
+  object-fit: contain;
   transition: opacity 0.18s ease, transform 0.25s ease;
 }
 
