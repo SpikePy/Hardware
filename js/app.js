@@ -210,7 +210,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'cpu',
       short: 'CPU',
-      image: './assets/images/pc-cpu.png?v=23',
+      image: './assets/images/pc-cpu.webp',
       contain: true,
       kicker: '01.1 / PROCESSOR',
       action: '3D V-CACHE',
@@ -228,7 +228,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'ram',
       short: 'RAM',
-      image: './assets/images/pc-ram.png?v=11',
+      image: './assets/images/pc-ram.webp',
       contain: true,
       kicker: '01.2 / SYSTEM MEMORY',
       action: 'SK HYNIX DDR5',
@@ -245,7 +245,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'gpu',
       short: 'GPU',
-      image: './assets/images/pc-gpu.png?v=14',
+      image: './assets/images/pc-gpu.webp',
       contain: true,
       kicker: '01.3 / GRAPHICS ENGINE',
       action: 'TRIPLE-FAN RDNA 4',
@@ -261,7 +261,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'storage',
       short: 'Storage',
-      image: './assets/images/pc-storage.png?v=10',
+      image: './assets/images/pc-storage.webp',
       contain: true,
       kicker: '01.4 / NVME ARRAY',
       action: 'PCIE 5.0 M.2 DUO',
@@ -280,7 +280,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'mainboard',
       short: 'Mainboard',
-      image: './assets/images/pc-mainboard.png?v=21',
+      image: './assets/images/pc-mainboard.webp',
       contain: true,
       kicker: '01.5 / MAINBOARD',
       action: 'AM5 PLATFORM',
@@ -297,7 +297,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'cooler',
       short: 'Cooler',
-      image: './assets/images/pc-cooler.png?v=34',
+      image: './assets/images/pc-cooler.webp',
       contain: true,
       kicker: '01.6 / THERMAL TOWER',
       action: 'DUAL-TOWER COOLING',
@@ -315,7 +315,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'psu',
       short: 'PSU',
-      image: './assets/images/pc-psu.png?v=28',
+      image: './assets/images/pc-psu.webp',
       contain: true,
       kicker: '01.7 / POWER DELIVERY',
       action: '850W PLATINUM',
@@ -330,7 +330,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'case',
       short: 'Case',
-      image: './assets/images/pc-case.png?v=24',
+      image: './assets/images/pc-case.webp',
       contain: true,
       kicker: '01.8 / CHASSIS',
       action: 'SOLID MID-TOWER',
@@ -498,165 +498,165 @@ const OFFICIAL_DEVICE_IMAGES = [
   // Peripherals
   {
     match: /ag276uzd|aoc/i,
-    url: 'https://cdn.sanity.io/images/hf5b3axp/production/e199efc56783fe02693aa1509ee8533d0e646cb0-2000x2000.png?w=1200&fit=max&auto=format',
+    url: './assets/images/peripheral-monitor.webp',
     mode: 'contain',
     alt: 'AOC AG276UZD 27" 4K OLED Monitor',
   },
   {
     match: /superlight\s*2|logitech\s+pro\s+x/i,
-    url: 'https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-superlight-2/new-gallery-assets-2025/pro-x-superlight-2-mice-top-angle-black-gallery-1.png',
+    url: './assets/images/peripheral-mouse.webp',
     mode: 'contain',
     alt: 'Logitech G PRO X SUPERLIGHT 2 Black',
   },
   {
     match: /deathstalker\s+v2\s+pro/i,
-    url: './assets/images/keyboard-razer.png',
+    url: './assets/images/keyboard-razer.webp',
     mode: 'contain',
     alt: 'Razer DeathStalker V2 Pro TKL',
   },
   {
     match: /herman\s+miller\s+aeron/i,
-    url: './assets/images/chair-aeron.png?v=3',
+    url: './assets/images/chair-aeron.webp',
     mode: 'contain',
     alt: 'Herman Miller Aeron Black',
   },
   {
     match: /quest\s*3|meta\s+quest/i,
-    url: './assets/images/peripheral-quest3.png',
+    url: './assets/images/peripheral-quest3.webp',
     mode: 'contain',
     alt: 'Meta Quest 3',
   },
   // Audio (all local transparent PNGs or pure dark-obsidian studio shots — zero white backgrounds!)
   {
     match: /7050c|8030c|genelec/i,
-    url: './assets/images/audio-genelec.png?v=4',
+    url: './assets/images/audio-genelec.webp',
     mode: 'contain',
     alt: 'Genelec 8030C + 7050C Subwoofer',
   },
   {
     match: /rode\s+ai-?1/i,
-    url: './assets/images/audio-rode-ai1.png?v=20',
+    url: './assets/images/audio-rode-ai1.webp',
     mode: 'contain',
     alt: 'Rode AI-1 USB Audio Interface',
   },
   {
     match: /protocol\s+max/i,
-    url: './assets/images/audio-protocol_max.png?v=20',
+    url: './assets/images/audio-protocol_max.webp',
     mode: 'contain',
     alt: 'CrinEar Protocol Max',
   },
   {
     match: /protocol\s+micro/i,
-    url: './assets/images/audio-protocol_micro.png?v=25',
+    url: './assets/images/audio-protocol_micro.webp',
     mode: 'contain',
     alt: 'CrinEar Protocol Micro',
   },
   {
     match: /hd\s*490\s*pro|sennheiser/i,
-    url: './assets/images/headphones-hd490.png?v=19',
+    url: './assets/images/headphones-hd490.webp',
     mode: 'contain',
     alt: 'Sennheiser HD 490 Pro (Open Back)',
   },
   {
     match: /crinear\s+reference/i,
-    url: './assets/images/audio-reference.png?v=16',
+    url: './assets/images/audio-reference.webp',
     mode: 'contain',
     alt: 'CrinEar Reference',
   },
   {
     match: /crinear\s+daybreak/i,
-    url: './assets/images/audio-daybreak.png?v=17',
+    url: './assets/images/audio-daybreak.webp',
     mode: 'contain',
     alt: 'CrinEar Daybreak',
   },
   {
     match: /crinear\s+nightfall/i,
-    url: './assets/images/audio-nightfall.png?v=16',
+    url: './assets/images/audio-nightfall.webp',
     mode: 'contain',
     alt: 'CrinEar Nightfall',
   },
   {
     match: /zero:\s*2|7hz/i,
-    url: './assets/images/audio-zero2.png',
+    url: './assets/images/audio-zero2.webp',
     mode: 'contain',
     alt: '7HZ x Crinacle Zero: 2',
   },
   {
     match: /chu\s*2|moondrop/i,
-    url: './assets/images/audio-chu2.png?v=12',
+    url: './assets/images/audio-chu2.webp',
     mode: 'contain',
     alt: 'Moondrop Chu 2',
   },
   {
     match: /bose\s+quietcomfort/i,
-    url: './assets/images/audio-bose.png?v=13',
+    url: './assets/images/audio-bose.webp',
     mode: 'contain',
     alt: 'Bose QuietComfort Earbuds II (Triple Black)',
   },
   {
     match: /aeroclip/i,
-    url: './assets/images/audio-aeroclip.png',
+    url: './assets/images/audio-aeroclip.webp',
     mode: 'contain',
     alt: 'Anker Soundcore AeroClip 2',
   },
   // Ecosystem
   {
     match: /nothing\s+phone\s*\(?3\)?/i,
-    url: 'https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0012_Phone-3-black.png',
+    url: './assets/images/device-phone.webp',
     mode: 'contain',
     alt: 'Nothing Phone (3) Black',
   },
   {
     match: /garmin\s+instinct\s*3/i,
-    url: './assets/images/device-garmin.png?v=5',
+    url: './assets/images/device-garmin.webp',
     mode: 'contain',
     alt: 'Garmin Instinct 3 Solar Tactical 50mm',
   },
   {
     match: /galaxy\s+tab\s+a11/i,
-    url: 'https://images.samsung.com/is/image/samsung/p6pim/de/sm-x230nzareub/gallery/de-galaxy-tab-a11-plus-sm-x230-sm-x230nzareub-550023594?$624_624_PNG$',
+    url: './assets/images/device-tablet.webp',
     mode: 'contain',
     alt: 'Samsung Galaxy Tab A11+ Grau',
   },
   {
     match: /steam\s+deck/i,
-    url: './assets/images/device-steamdeck.png?v=27',
+    url: './assets/images/device-steamdeck.webp',
     mode: 'contain',
     alt: 'Steam Deck OLED',
   },
   {
     match: /controllers|steam\s+controller|xbox/i,
-    url: './assets/images/device-controllers.png?v=8',
+    url: './assets/images/device-controllers.webp',
     mode: 'contain',
     alt: 'Steam Controller (2026) & Xbox Wireless Controllers (Orange & Pink)',
   },
   {
     match: /dji\s+mini\s*4k/i,
-    url: 'https://se-cdn.djiits.com/tpc/uploads/spu/cover/3e3d9bcda7e0444fe98fb0e66b7c77a1@ultra.png',
+    url: './assets/images/device-camera.webp',
     mode: 'contain',
     alt: 'DJI Mini 4K',
   },
   {
     match: /osmo\s+action\s*6/i,
-    url: 'https://www-cdn.djiits.com/cms/uploads/ae781cd30b6dc794eb49ad3d44e26845@374*374.png',
+    url: './assets/images/device-drone.webp',
     mode: 'contain',
     alt: 'DJI Osmo Action 6',
   },
   {
     match: /tuxedo\s+infinitybook/i,
-    url: './assets/images/device-laptop.png?v=6',
+    url: './assets/images/device-laptop.webp',
     mode: 'contain',
     alt: 'TUXEDO InfinityBook Pro AMD Gen10',
   },
   {
     match: /raspberry\s+pi\s*5/i,
-    url: './assets/images/device-rpi5.png?v=25',
+    url: './assets/images/device-rpi5.webp',
     mode: 'contain',
     alt: 'Raspberry Pi 5 (8GB)',
   },
   {
     match: /kindle\s+paperwhite|ebook/i,
-    url: './assets/images/device-kindle.png?v=5',
+    url: './assets/images/device-kindle.webp',
     mode: 'contain',
     alt: 'Kindle Paperwhite (11th Gen)',
   },
@@ -1002,6 +1002,26 @@ function initStackedFocusStage(chapters) {
 
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll, { passive: true });
+
+  // Keyboard navigation (ArrowLeft / ArrowRight) when Desktop stage is in view
+  const teardownSection = document.getElementById('pc-teardown');
+  window.addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const tag = document.activeElement?.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if (!teardownSection) return;
+    const rect = teardownSection.getBoundingClientRect();
+    const inView = rect.top < window.innerHeight * 0.6 && rect.bottom > window.innerHeight * 0.4;
+    if (!inView) return;
+    const cur = Math.round(currentProgress);
+    const next = Math.max(0, Math.min(chapters.length - 1, cur + (e.key === 'ArrowRight' ? 1 : -1)));
+    if (next !== cur) {
+      e.preventDefault();
+      steps[next]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  });
+
   currentProgress = computeScrollProgress();
   renderStack(currentProgress);
 }
