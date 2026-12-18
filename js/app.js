@@ -209,7 +209,8 @@ function renderTeardown(model, tuning) {
     {
       stage: 'case',
       short: 'Case',
-      image: './assets/images/pc-case.jpg?v=20',
+      image: './assets/images/pc-case.png?v=21',
+      contain: true,
       kicker: '01.1 / CHASSIS EXTERIOR',
       action: 'OUTER SHELL',
       title: d.case?.name || 'PC Chassis',
@@ -224,7 +225,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'mainboard',
       short: 'Mainboard',
-      image: './assets/images/pc-mainboard.png?v=20',
+      image: './assets/images/pc-mainboard.png?v=21',
       contain: true,
       kicker: '01.2 / CHASSIS OPENED',
       action: 'BACKBONE IN FOCUS',
