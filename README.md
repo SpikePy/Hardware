@@ -66,6 +66,8 @@
     - 2× Xbox Wireless Controller (Orange & Pink)
 - Actioncam: DJI Osmo Action 6
 - Drone: DJI Mini 4K
+- TV: Samsung OLED S95C 65" (GQ65S95CATXZG)
+    - 65" 4K QD-OLED · 144 Hz · One Connect Box
 - Software
     - OS: CachyOS
     - Desktop: GNOME

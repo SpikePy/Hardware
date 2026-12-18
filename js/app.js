@@ -658,15 +658,21 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /dji\s+mini\s*4k/i,
-    url: './assets/images/device-camera.webp?v=5',
+    url: './assets/images/device-camera.webp?v=6',
     mode: 'contain',
     alt: 'DJI Mini 4K',
   },
   {
     match: /osmo\s+action\s*6/i,
-    url: './assets/images/device-drone.webp?v=3',
+    url: './assets/images/device-drone.webp?v=4',
     mode: 'contain',
     alt: 'DJI Osmo Action 6',
+  },
+  {
+    match: /s95c|gq65s95c|\btv\b/i,
+    url: './assets/images/device-tv.webp',
+    mode: 'contain',
+    alt: 'Samsung OLED S95C 65" TV',
   },
   {
     match: /tuxedo\s+infinitybook/i,
