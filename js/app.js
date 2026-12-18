@@ -554,6 +554,12 @@ const OFFICIAL_DEVICE_IMAGES = [
     alt: 'Genelec 8030C + 7050C Subwoofer',
   },
   {
+    match: /nubert|sp-?500/i,
+    url: './assets/images/audio-nubert.webp',
+    mode: 'contain',
+    alt: 'Nubert nuPro SP-500 Floorstanding Speakers',
+  },
+  {
     match: /rode\s+ai-?1/i,
     url: './assets/images/audio-rode-ai1.webp',
     mode: 'contain',
@@ -652,7 +658,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /dji\s+mini\s*4k/i,
-    url: './assets/images/device-camera.webp?v=4',
+    url: './assets/images/device-camera.webp?v=5',
     mode: 'contain',
     alt: 'DJI Mini 4K',
   },

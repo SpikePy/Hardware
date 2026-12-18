@@ -18,7 +18,9 @@
             - Rode AI-1
             - CrinEar Protocol Max
             - CrinEar Protocol Micro
-        - Speaker: Genelec 8030C + 7050C (Subwoofer)
+        - Speaker:
+            - Genelec 8030C + 7050C (Subwoofer)
+            - Nubert nuPro SP-500
         - Headphones:
             - Wired:
                 - Sennheiser HD 480 Pro (Closed Back)
