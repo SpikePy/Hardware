@@ -545,7 +545,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /protocol\s+micro/i,
-    url: './assets/images/audio-protocol_micro.png?v=20',
+    url: './assets/images/audio-protocol_micro.png?v=25',
     mode: 'contain',
     alt: 'CrinEar Protocol Micro',
   },
@@ -648,7 +648,7 @@ const OFFICIAL_DEVICE_IMAGES = [
   },
   {
     match: /raspberry\s+pi\s*5/i,
-    url: './assets/images/device-rpi5.png?v=5',
+    url: './assets/images/device-rpi5.png?v=25',
     mode: 'contain',
     alt: 'Raspberry Pi 5 (8GB)',
   },
