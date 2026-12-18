@@ -243,28 +243,11 @@ function renderTeardown(model, tuning) {
       ],
     },
     {
-      stage: 'mainboard',
-      short: 'Mainboard',
-      image: './assets/images/pc-mainboard.png?v=21',
-      contain: true,
-      kicker: '01.3 / MAINBOARD',
-      action: 'AM5 PLATFORM',
-      title: d.mainboard?.name || 'Mainboard',
-      story:
-        'ATX AM5 motherboard with grooved VRM heatsinks, armored PCIe 5.0 x16 slot, four DDR5 DIMM slots, and M.2 thermal guards.',
-      specs: [
-        ...(d.mainboard?.details.map((x) => x.text) || []),
-        ...(tuning?.cpuSpecs?.['All-core load (16 threads)']
-          ? [`Platform OS: ${tuning.metaLine}`]
-          : []),
-      ],
-    },
-    {
       stage: 'gpu',
       short: 'GPU',
       image: './assets/images/pc-gpu.png?v=14',
       contain: true,
-      kicker: '01.4 / GRAPHICS ENGINE',
+      kicker: '01.3 / GRAPHICS ENGINE',
       action: 'TRIPLE-FAN RDNA 4',
       title: d.gpu?.name || 'Graphics Card',
       story:
@@ -280,7 +263,7 @@ function renderTeardown(model, tuning) {
       short: 'Storage',
       image: './assets/images/pc-storage.png?v=10',
       contain: true,
-      kicker: '01.5 / NVME ARRAY',
+      kicker: '01.4 / NVME ARRAY',
       action: 'PCIE 5.0 M.2 DUO',
       title:
         d.storage?.name && d.storage.name.toLowerCase() !== 'storage'
@@ -292,6 +275,23 @@ function renderTeardown(model, tuning) {
         'Two 4 TB Samsung 9100 PRO M.2 NVMe drives (system drive on PCIe 5.0 x4, data drive on PCIe 4.0 x2).',
       specs: [
         ...(d.storage?.details.map((x) => x.text) || []),
+      ],
+    },
+    {
+      stage: 'mainboard',
+      short: 'Mainboard',
+      image: './assets/images/pc-mainboard.png?v=21',
+      contain: true,
+      kicker: '01.5 / MAINBOARD',
+      action: 'AM5 PLATFORM',
+      title: d.mainboard?.name || 'Mainboard',
+      story:
+        'ATX AM5 motherboard with grooved VRM heatsinks, armored PCIe 5.0 x16 slot, four DDR5 DIMM slots, and M.2 thermal guards.',
+      specs: [
+        ...(d.mainboard?.details.map((x) => x.text) || []),
+        ...(tuning?.cpuSpecs?.['All-core load (16 threads)']
+          ? [`Platform OS: ${tuning.metaLine}`]
+          : []),
       ],
     },
     {
