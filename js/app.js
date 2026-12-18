@@ -262,7 +262,7 @@ function renderTeardown(model, tuning) {
     {
       stage: 'storage',
       short: 'Storage',
-      image: './assets/images/pc-storage.webp',
+      image: './assets/images/pc-storage.webp?v=2',
       contain: true,
       kicker: '01.4 / NVME ARRAY',
       action: 'PCIE 5.0 M.2 DUO',
